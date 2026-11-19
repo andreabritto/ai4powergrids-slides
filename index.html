@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI4PowerGrids @ NeurIPS 2026 – Workshop deck</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/deck.css" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+</head>
+<body>
+<!--
+  HOW TO EDIT
+  - Each <section class="slide"> is one 1920×1080 slide. Copy/paste to add more.
+  - Hero slides (class "slide--hero") show the animated banner. Tune per slide with:
+      data-focus-x / data-focus-y  : which part of the banner to show, 0–100 (like background-position %);
+                                     with panning on, only focus-y applies
+      data-intensity               : animation brightness, e.g. 0.6 for subtler, 1.3 for stronger
+      data-speed                   : animation speed (default 0.5)
+      data-pan                     : seconds per slow pan sweep across the banner (default 180, 0 = fixed view at data-focus-x)
+  - Add class="fragment" to any element to reveal it on the next key press.
+  - Slides are grouped in <div class="part"> blocks; slide numbers (e.g. 3 / 7) count within each part.
+  - The deck follows the day: welcome, opening, break, posters 1, lunch, panel, posters 2, closing.
+    Break slides (class "slide--hold") have ids, so index.html#lunch jumps straight to one.
+  - Lines marked TODO are placeholders to fill in on the day.
+-->
+<main class="deck">
+
+  <!-- ====== BREAK SLIDES: leave up while no one is presenting ====== -->
+  <!-- Before the start (leave up until 08:30) -->
+  <section class="slide slide--hero slide--hold" id="welcome" data-mood="calm" data-focus-y="35" data-intensity="1.1" data-pan="240">
+    <div class="hero-bg"></div>
+    <div class="hero-shade hold__shade"></div>
+    <div class="hero-badge"><img src="assets/favicon.svg" alt="" />AI4PowerGrids <span class="muted" style="font-weight:400">· NeurIPS 2026</span></div>
+    <div class="hold__content">
+      <div class="pill">Welcome</div>
+      <h1>AI Foundations for Power Grids</h1>
+      <p class="subtitle">NeurIPS 2026 Workshop · Room MR C2.5 &amp; C2.6</p>
+      <div class="hold__time"><span>We start at</span><strong>08:30</strong></div>
+    </div>
+      <div class="hold__bottom"><div class="hold-next">
+        <div class="hold-next__label">Coming up</div>
+        <div class="hold-next__list">
+          <div class="hold-next__item"><div class="hold-next__time">08:30</div><div><div class="hold-next__type">Workshop</div><div class="hold-next__title">Opening remarks</div></div></div>
+          <div class="hold-next__item"><div class="hold-next__time">08:45</div><div><div class="hold-next__type">Invited talk</div><div class="hold-next__title"><strong>Hendrik Hamann</strong> · Quo vadis – Grid Foundation Models</div></div></div>
+        </div>
+      </div></div>
+  </section>
+
+  <!-- =========================== OPENING =========================== -->
+  <div class="part" data-part="opening">
+
+  <!-- Opening title -->
+  <section class="slide slide--hero" id="opening" data-focus-x="62" data-focus-y="30">
+    <div class="hero-bg"></div>
+    <div class="hero-shade"></div>
+    <div class="hero-badge"><img src="assets/favicon.svg" alt="" />AI4PowerGrids</div>
+    <div class="hero-content">
+      <div class="pill">Opening Remarks</div>
+      <p class="eyebrow">NeurIPS 2026 Workshop</p>
+      <h1>AI Foundations for Power Grids</h1>
+      <p class="subtitle">From models to deployment at scale.</p>
+      <div class="hero-meta">
+        <span>Saturday, December 12, 2026</span>
+        <span>Room MR C2.5 &amp; C2.6 · Sydney</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Organizers -->
+  <section class="slide">
+    <div class="slide__brand"><span><img src="assets/favicon.svg" alt="" /><strong>AI4PowerGrids</strong> · NeurIPS 2026</span><span>Organizers</span></div>
+    <h2>Organizing committee</h2>
+    <div class="people">
+      <div class="person"><img src="assets/people/andrea.jpg" alt="" /><div class="name">Andrea Britto Mattos Lima</div><div class="aff">Microsoft Research</div></div>
+      <div class="person"><img src="assets/people/baosen.jpg" alt="" /><div class="name">Baosen Zhang</div><div class="aff">University of Washington</div></div>
+      <div class="person"><img src="assets/people/christopher.jpg" alt="" /><div class="name">Christopher Yeh</div><div class="aff">Harvard University</div></div>
+      <div class="person"><img src="assets/people/rabab.jpg" alt="" /><div class="name">Rabab Haider</div><div class="aff">University of Michigan</div></div>
+      <div class="person"><img src="assets/people/thomas.jpg" alt="" /><div class="name">Thomas Brunschwiler</div><div class="aff">IBM Research – Zurich</div></div>
+      <div class="person"><img src="assets/people/nicolas.jpg" alt="" /><div class="name">Nicolas Christianson</div><div class="aff">Johns Hopkins University</div></div>
+      <div class="person"><img src="assets/people/wenqi.jpg" alt="" /><div class="name">Wenqi Cui</div><div class="aff">New York University</div></div>
+    </div>
+    <div class="logos">
+      <img src="assets/logos/microsoft.svg" alt="Microsoft Research" />
+      <img src="assets/logos/uw.png" alt="University of Washington" />
+      <img src="assets/logos/harvard.png" alt="Harvard University" />
+      <img src="assets/logos/michigan.png" alt="University of Michigan" />
+      <img src="assets/logos/ibm.svg" alt="IBM Research" />
+      <img src="assets/logos/jhu.png" alt="Johns Hopkins University" />
+      <img src="assets/logos/nyu.png" alt="New York University" />
+    </div>
+    <div class="slide__num"></div>
+  </section>
+
+  <!-- Why AI4PowerGrids? -->
+  <section class="slide">
+    <div class="slide__brand"><span><img src="assets/favicon.svg" alt="" /><strong>AI4PowerGrids</strong> · NeurIPS 2026</span><span>Opening remarks</span></div>
+    <h2>Why AI4PowerGrids?</h2>
+    <div class="cols cols--3">
+      <div class="card fragment"><h3>Opportunity</h3><p>AI is opening new possibilities for modeling, optimizing and operating power systems.</p></div>
+      <div class="card fragment"><h3>Challenge</h3><p>Moving from promising ML results to reliable, real-world grid applications remains difficult.</p></div>
+      <div class="card fragment"><h3>Our goal</h3><p>Bring ML researchers and power systems experts together to identify the gaps, share progress and accelerate practical impact.</p></div>
+    </div>
+    <blockquote class="quote quote--closing fragment">What would it take for AI models to enter a power grid control room?</blockquote>
+    <div class="slide__num"></div>
+  </section>
+
+  <!-- At a glance -->
+  <section class="slide">
+    <div class="slide__brand"><span><img src="assets/favicon.svg" alt="" /><strong>AI4PowerGrids</strong> · NeurIPS 2026</span><span>Opening remarks</span></div>
+    <h2>AI4PowerGrids 2026 at a glance</h2>
+    <div class="stats stats--6">
+      <div class="stat"><div class="stat__value">98</div><div class="stat__label">valid submissions</div></div>
+      <div class="stat"><div class="stat__value">31</div><div class="stat__label">accepted papers</div></div>
+      <div class="stat"><div class="stat__value">32%</div><div class="stat__label">acceptance rate</div></div>
+      <div class="stat"><div class="stat__value">4</div><div class="stat__label">oral presentations</div></div>
+      <div class="stat"><div class="stat__value">31</div><div class="stat__label">poster presentations</div></div>
+    </div>
+    <div class="slide__num"></div>
+  </section>
+
+  <!-- What we hope to achieve -->
+  <section class="slide">
+    <div class="slide__brand"><span><img src="assets/favicon.svg" alt="" /><strong>AI4PowerGrids</strong> · NeurIPS 2026</span><span>Opening remarks</span></div>
+    <h2>What do we hope to achieve today?</h2>
+    <p class="lead">Today is about connecting communities: ML researchers, power systems experts and practitioners.</p>
+    <ol class="questions">
+      <li class="fragment">What are the biggest gaps between ML research and real-world grid needs?</li>
+      <li class="fragment">What benchmarks, datasets and evaluation practices are missing?</li>
+      <li class="fragment">How can the ML and power systems communities collaborate more effectively?</li>
+    </ol>
+    <div class="slide__num"></div>
+  </section>
+
+  <!-- Today's program -->
+  <section class="slide">
+    <div class="slide__brand"><span><img src="assets/favicon.svg" alt="" /><strong>AI4PowerGrids</strong> · NeurIPS 2026</span><span>All times AEDT</span></div>
+    <h2>Today's program</h2>
+    <div class="program-layout">
+      <div class="program">
+        <div class="card"><div class="program__value">8</div><div><h3>Invited talks</h3><p>Perspectives from machine learning and power systems</p></div></div>
+        <div class="card"><div class="program__value">4</div><div><h3>Contributed orals</h3><p>Selected research, 12 min + 3 min Q&amp;A</p></div></div>
+        <div class="card"><div class="program__value">2</div><div><h3>Poster sessions</h3><p>11:15 and 15:00 · all 31 papers on display in both</p></div></div>
+        <div class="card"><div class="program__value">1</div><div><h3>Panel · 13:00</h3><p>What would it take for AI models to enter a power grid control room?</p></div></div>
+        <div class="card program__lunch">
+          <img class="program__logo" src="assets/logos/microsoft.svg" alt="Microsoft" />
+          <div><h3>Informal network lunch · 12:00</h3><p>Lunch sponsored by <strong>Microsoft</strong>, with a lunchtime talk by Luis Piloto at 12:30</p></div>
+        </div>
+      </div>
+      <div class="qr-stack">
+        <figure class="qr"><img src="assets/qr/website.svg" alt="QR code: ai4powergrids.github.io" /><figcaption>Program &amp; speakers<span>ai4powergrids.github.io</span></figcaption></figure>
+        <figure class="qr"><img src="assets/qr/openreview.svg" alt="QR code: OpenReview workshop page" /><figcaption>Papers<span>OpenReview</span></figcaption></figure>
+      </div>
+    </div>
+    <p class="program__note muted">Coffee, tea &amp; snacks 08:00–09:30 and 15:00–15:30</p>
+    <div class="slide__num"></div>
+  </section>
+
+  <!-- Hand-off to first speaker -->
+  <section class="slide slide--hero" data-focus-x="20" data-focus-y="40" data-intensity="0.8">
+    <div class="hero-bg"></div>
+    <div class="hero-shade"></div>
+    <div class="hero-content">
+      <p class="eyebrow">Up next · 08:45</p>
+      <h1>Hendrik Hamann</h1>
+      <p class="subtitle">Quo vadis – Grid Foundation Models</p>
+      <div class="hero-meta"><span>Stony Brook University &amp; Brookhaven National Laboratory</span></div>
+    </div>
+  </section>
+
+  </div>
+
+  <!-- ====== BREAK SLIDES: leave up while no one is presenting ====== -->
+  <!-- Break 10:00–10:30 -->
+  <section class="slide slide--hero slide--hold" id="break-1" data-mood="break" data-focus-y="35" data-intensity="1.1" data-pan="240">
+    <div class="hero-bg"></div>
+    <div class="hero-shade hold__shade"></div>
+    <div class="hero-badge"><img src="assets/favicon.svg" alt="" />AI4PowerGrids <span class="muted" style="font-weight:400">· NeurIPS 2026</span></div>
+    <div class="hold__content">
+      <div class="pill">Break</div>
+      <h1>Break &amp; poster setup</h1>
+      <p class="subtitle">Presenters: please put up your posters during the break.</p>
+      <div class="hold__time"><span>Back at</span><strong>10:30</strong></div>
+    </div>
+      <div class="hold__bottom"><div class="hold-next">
+        <div class="hold-next__label">Coming up</div>
+        <div class="hold-next__list">
+          <div class="hold-next__item"><div class="hold-next__time">10:30</div><div><div class="hold-next__type">Invited talk</div><div class="hold-next__title"><strong>Christine Chen</strong> · AI for control and operation of modern power grids: opportunities and challenges</div></div></div>
+          <div class="hold-next__item"><div class="hold-next__time">11:00</div><div><div class="hold-next__type">Oral presentation</div><div class="hold-next__title">Benchmarking CPU, GPU, and ML Power-Flow Solvers from 14 to 70,000 Buses</div></div></div>
+        </div>
+      </div></div>
+  </section>
+
+  <!-- Poster session 1, 11:15–12:00 -->
+  <section class="slide slide--hero slide--hold" id="posters-1" data-mood="posters" data-focus-y="35" data-intensity="1.1" data-pan="240">
+    <div class="hero-bg"></div>
+    <div class="hero-shade hold__shade"></div>
+    <div class="hero-badge"><img src="assets/favicon.svg" alt="" />AI4PowerGrids <span class="muted" style="font-weight:400">· NeurIPS 2026</span></div>
+    <div class="hold__content">
+      <div class="pill">Poster session</div>
+      <h1>Poster session · part 1</h1>
+      <p class="subtitle">All 31 accepted papers are on display. Grab an author and ask away!</p>
+      <div class="hold__time"><span>Until</span><strong>12:00</strong></div>
+    </div>
+      <div class="hold__bottom"><div class="hold-next">
+        <div class="hold-next__label">Coming up</div>
+        <div class="hold-next__list">
+          <div class="hold-next__item"><div class="hold-next__time">12:00</div><div><div class="hold-next__type">Lunch</div><div class="hold-next__title">Informal network lunch</div></div></div>
+          <div class="hold-next__item"><div class="hold-next__time">12:30</div><div><div class="hold-next__type">Lunchtime talk</div><div class="hold-next__title"><strong>Luis Piloto</strong> · Accelerating Power System Optimization with Machine Learning</div></div></div>
+        </div>
+      </div></div>
+  </section>
+
+  <!-- Lunch 12:00–12:30 (menu card on the right) -->
+  <section class="slide slide--hero slide--hold has-menu" id="lunch" data-mood="lunch" data-focus-y="35" data-intensity="1.1" data-pan="240">
+    <div class="hero-bg"></div>
+    <div class="hero-shade hold__shade"></div>
+    <div class="hero-badge"><img src="assets/favicon.svg" alt="" />AI4PowerGrids <span class="muted" style="font-weight:400">· NeurIPS 2026</span></div>
+    <div class="hold__content">
+      <div class="pill">Lunch</div>
+      <h1>Informal network lunch</h1>
+      <p class="subtitle">Grab a lunch box and meet the community. Lunch kindly sponsored by Microsoft.</p>
+      <div class="hold__time"><span>Lunchtime talk at</span><strong>12:30</strong></div>
+    </div>
+    <aside class="hold-menu">
+      <div class="hold-menu__label">On the menu</div>
+      <ul>
+        <li><div class="hold-menu__name">Sandwiches</div><div class="hold-menu__desc">Smoked ham, sopressa salami, herb mayo, Swiss cheese, tomato and lettuce on white bread</div></li>
+        <li><div class="hold-menu__name">Falafel wraps<span class="hold-menu__tag" title="Gluten free">GF</span><span class="hold-menu__tag" title="Vegan">VE</span></div><div class="hold-menu__desc">Gluten-free falafel wrap with vegan mayo, cucumber, tomato, lettuce and sweet chilli sauce</div></li>
+      </ul>
+      <div class="hold-menu__legend">GF gluten free · VE vegan</div>
+    </aside>
+      <div class="hold__bottom"><div class="hold-next">
+        <div class="hold-next__label">Coming up</div>
+        <div class="hold-next__list">
+          <div class="hold-next__item"><div class="hold-next__time">12:30</div><div><div class="hold-next__type">Lunchtime talk</div><div class="hold-next__title"><strong>Luis Piloto</strong> · Accelerating Power System Optimization with Machine Learning</div></div></div>
+          <div class="hold-next__item"><div class="hold-next__time">13:00</div><div><div class="hold-next__type">Panel</div><div class="hold-next__title">What would it take for AI models to enter a power grid control room?</div></div></div>
+        </div>
+      </div></div>
+  </section>
+
+  <!-- =========================== PANEL (13:00) =========================== -->
+  <div class="part" data-part="panel">
+
+  <!-- Panel (single slide, stays up for the whole session) -->
+  <section class="slide slide--hero slide--panel" id="panel" data-focus-y="35" data-intensity="0.9">
+    <div class="hero-bg"></div>
+    <div class="hero-shade"></div>
+    <div class="hero-badge"><img src="assets/favicon.svg" alt="" />AI4PowerGrids</div>
+    <div class="hero-content">
+      <div class="pill">Panel · 13:00</div>
+      <h1>What would it take for AI models to enter a power grid control room?</h1>
+      <div class="panel-people">
+        <div class="panel-person"><img src="assets/people/arnaud-zinflou.jpg" alt="" /><div><div class="name">Arnaud Zinflou</div><div class="aff">Hydro-Québec</div></div></div>
+        <div class="panel-person"><img src="assets/people/priya-donti.jpg" alt="" /><div><div class="name">Priya Donti</div><div class="aff">MIT</div></div></div>
+        <div class="panel-meta">Moderated by <strong>TODO: moderator</strong><br />30 min discussion + 15 min audience Q&amp;A</div>
+      </div>
+    </div>
+  </section>
+
+  </div>
+
+  <!-- ====== BREAK SLIDES: leave up while no one is presenting ====== -->
+  <!-- Coffee & poster session 2, 15:00–15:30 -->
+  <section class="slide slide--hero slide--hold" id="posters-2" data-mood="posters" data-focus-y="35" data-intensity="1.1" data-pan="240">
+    <div class="hero-bg"></div>
+    <div class="hero-shade hold__shade"></div>
+    <div class="hero-badge"><img src="assets/favicon.svg" alt="" />AI4PowerGrids <span class="muted" style="font-weight:400">· NeurIPS 2026</span></div>
+    <div class="hold__content">
+      <div class="pill">Poster session</div>
+      <h1 class="hold__title--long">Coffee break &amp; poster session · part 2</h1>
+      <p class="subtitle">Coffee, tea and snacks are served. All accepted papers are on display.</p>
+      <div class="hold__time"><span>Talks resume at</span><strong>15:30</strong></div>
+    </div>
+      <div class="hold__bottom"><div class="hold-next">
+        <div class="hold-next__label">Coming up</div>
+        <div class="hold-next__list">
+          <div class="hold-next__item"><div class="hold-next__time">15:30</div><div><div class="hold-next__type">Invited talk</div><div class="hold-next__title"><strong>Bernardo Costa</strong> · Can we detect multistage strategies in the Energy market?</div></div></div>
+          <div class="hold-next__item"><div class="hold-next__time">16:00</div><div><div class="hold-next__type">Invited talk</div><div class="hold-next__title"><strong>Nando Ochoa</strong> · Learning Where No Electrical Model Exists: Voltage Calculations from Real Smart Meter Data</div></div></div>
+        </div>
+      </div></div>
+  </section>
+
+  <!-- =========================== CLOSING =========================== -->
+  <div class="part" data-part="closing">
+
+  <!-- Closing title -->
+  <section class="slide slide--hero" id="closing" data-focus-x="85" data-focus-y="35">
+    <div class="hero-bg"></div>
+    <div class="hero-shade"></div>
+    <div class="hero-badge"><img src="assets/favicon.svg" alt="" />AI4PowerGrids</div>
+    <div class="hero-content">
+      <div class="pill">Closing Remarks</div>
+      <h1>Thank you for a<br />great day</h1>
+      <p class="subtitle">AI Foundations for Power Grids · NeurIPS 2026</p>
+    </div>
+  </section>
+
+  <!-- What did we learn? -->
+  <section class="slide">
+    <div class="slide__brand"><span><img src="assets/favicon.svg" alt="" /><strong>AI4PowerGrids</strong> · NeurIPS 2026</span><span>Closing remarks</span></div>
+    <h2>What did we learn today?</h2>
+    <ol class="questions questions--answers">
+      <li class="fragment"><span class="muted">Gaps between ML research and real-world grid needs</span><br />TODO: takeaway</li>
+      <li class="fragment"><span class="muted">Missing benchmarks, datasets and evaluation practices</span><br />TODO: takeaway</li>
+      <li class="fragment"><span class="muted">How the ML and power systems communities can collaborate</span><br />TODO: takeaway (e.g. from the panel)</li>
+    </ol>
+    <div class="slide__num"></div>
+  </section>
+
+  <!-- Best paper -->
+  <section class="slide">
+    <div class="slide__brand"><span><img src="assets/favicon.svg" alt="" /><strong>AI4PowerGrids</strong> · NeurIPS 2026</span><span>Award</span></div>
+    <h2>Best Paper Award</h2>
+    <p class="lead">And the award goes to…</p>
+    <div class="award fragment">
+      <p class="eyebrow warm">Best Paper · AI4PowerGrids 2026</p>
+      <p class="award__title">TODO: Paper title</p>
+      <p class="award__authors">TODO: Authors</p>
+    </div>
+    <div class="slide__num"></div>
+  </section>
+
+  <!-- Acknowledgments -->
+  <section class="slide">
+    <div class="slide__brand"><span><img src="assets/favicon.svg" alt="" /><strong>AI4PowerGrids</strong> · NeurIPS 2026</span><span>Closing remarks</span></div>
+    <h2>Thank you</h2>
+    <div class="thanks">
+      <div class="card"><h3>Authors &amp; attendees</h3><p>98 submissions and a full room – you made this workshop</p></div>
+      <div class="card"><h3>Program committee &amp; reviewers</h3><p>For careful reviews of every submission</p></div>
+      <div class="card"><h3>Invited speakers &amp; panelists</h3><p>8 invited talks and a lively panel discussion</p></div>
+      <div class="card"><h3>Sponsors &amp; supporters</h3><p><strong>Microsoft</strong>, for sponsoring today's network lunch</p></div>
+    </div>
+    <div class="slide__num"></div>
+  </section>
+
+  <!-- Thank you / stay in touch -->
+  <section class="slide slide--hero" data-focus-x="50" data-focus-y="40" data-intensity="1.2">
+    <div class="hero-bg"></div>
+    <div class="hero-shade"></div>
+    <div class="hero-badge"><img src="assets/favicon.svg" alt="" />AI4PowerGrids</div>
+    <div class="hero-content">
+      <h1>Thank you!</h1>
+      <p class="subtitle">Let's keep building AI the grid can trust.</p>
+      <div class="hero-meta">
+        <span>ai4powergrids.github.io</span>
+        <span>ai4powergrids@gmail.com</span>
+      </div>
+    </div>
+    <figure class="qr qr--hero"><img src="assets/qr/website.svg" alt="QR code: ai4powergrids.github.io" /><figcaption>ai4powergrids.github.io</figcaption></figure>
+  </section>
+  </div>
+
+</main>
+
+<div class="progress"></div>
+<div class="help">← → navigate · F fullscreen · B blank · H hide · Ctrl+P export PDF</div>
+
+<script src="assets/grid-data.js"></script>
+<script src="assets/grid-animation.js"></script>
+<script src="assets/deck.js"></script>
+</body>
+</html>
