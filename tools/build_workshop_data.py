@@ -100,6 +100,37 @@ def main() -> None:
                "n_borderline": sum(1 for v in pl.values() if "area_alt" in v)}
 
     # --- B) workshop vs main: ML themes + CFP evaluation themes -------
+    # The "Physics-informed / grounded" keyword rule alone undercounts the main conference:
+    # many papers say "physics-guided", "physically informed", "Hamiltonian neural network", etc.
+    # instead of the literal phrase. tools/data/main-track-physics-informed.json is a hand-reviewed
+    # count (read every candidate from a much broader keyword net) that replaces the regex count
+    # for this one theme; see that file's _about for the full methodology and exclusions.
+    physics_reviewed = json.loads((HERE / "data" / "main-track-physics-informed.json").read_text(encoding="utf-8"))
+    physics_main_count = 0
+    for frag in physics_reviewed["title_contains"]:
+        hit = [p for p in main_papers if frag in p.title]
+        assert len(hit) == 1, f"{frag!r} matches {len(hit)} main-conference Sydney papers"
+        physics_main_count += 1
+
+    # The narrow rule undercounts the workshop's own papers the same way: tools/data/workshop-physics-informed.json
+    # hand-reviews all 31 abstracts against the same broadened net and replaces the regex count; see its _about.
+    physics_ws_reviewed = json.loads((HERE / "data" / "workshop-physics-informed.json").read_text(encoding="utf-8"))
+    physics_ws_count = 0
+    for frag in physics_ws_reviewed["title_contains"]:
+        hit = [w for w in raw if frag in w["title"]]
+        assert len(hit) == 1, f"{frag!r} matches {len(hit)} workshop papers"
+        physics_ws_count += 1
+
+    # Same undercount problem for "Graph neural networks": the keyword rule misses "GCN", "GAT",
+    # "graph learning/embedding", etc. tools/data/main-track-gnn.json hand-reviews the EXTRA papers
+    # a broader net finds beyond the keyword rule (see its _about); add its count to the regex count.
+    gnn_reviewed = json.loads((HERE / "data" / "main-track-gnn.json").read_text(encoding="utf-8"))
+    gnn_extra_count = 0
+    for frag in gnn_reviewed["title_contains"]:
+        hit = [p for p in main_papers if frag in p.title]
+        assert len(hit) == 1, f"{frag!r} matches {len(hit)} main-conference Sydney papers"
+        gnn_extra_count += 1
+
     specs = [(n, re.compile(p, re.I), "focus", "theme") for n, p in ML_THEMES] + \
             [(n, re.compile(p, re.I), mode, "eval") for n, p, mode in EVAL_THEMES]
 
@@ -113,6 +144,11 @@ def main() -> None:
         m = sum(1 for p in main_papers if matches(rx, p, mode))
         kl = sum(1 for p in ws if loose(rx, p, mode))
         ml = sum(1 for p in main_papers if loose(rx, p, mode))
+        if name == "Physics-informed / grounded":
+            k = kl = physics_ws_count
+            m = ml = physics_main_count
+        elif name == "Graph neural networks":
+            m = ml = m + gnn_extra_count
         _, pv = fisher_exact([[k, n_ws - k], [m, n_main - m]])
         _, pvl = fisher_exact([[kl, n_ws - kl], [ml, n_main - ml]])
         lo, hi = analyze.wilson_interval(k, n_ws)

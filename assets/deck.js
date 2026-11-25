@@ -43,6 +43,26 @@
     return animations.get(slide);
   }
 
+  // Count-up animation for the "at a glance" stat grid: each number eases from 0 to
+  // its real value whenever its slide becomes active. The target is cached on first
+  // run (as text), so it survives re-entering the slide and skips non-numeric values.
+  function animateCount(el) {
+    if (!el.dataset.countTarget) el.dataset.countTarget = el.textContent.trim();
+    const target = el.dataset.countTarget;
+    const m = target.match(/^([\d,]+)(.*)$/);
+    if (!m) return;
+    const end = parseInt(m[1].replace(/,/g, ''), 10);
+    const suffix = m[2];
+    const duration = 800;
+    const start = performance.now();
+    (function frame(now) {
+      const t = Math.min(1, (now - start) / duration);
+      const eased = 1 - Math.pow(1 - t, 3);
+      el.textContent = Math.round(end * eased).toLocaleString('en-US') + suffix;
+      if (t < 1) requestAnimationFrame(frame); else el.textContent = target;
+    })(start);
+  }
+
   function show(i, { revealAll = false } = {}) {
     index = Math.max(0, Math.min(slides.length - 1, i));
     slides.forEach((s, j) => {
@@ -52,6 +72,7 @@
       const anim = s.querySelector('.hero-bg') ? heroAnimation(s) : null;
       if (anim) active ? anim.start() : anim.stop();
     });
+    slides[index].querySelectorAll('.stats .stat__value, .stats [data-wd]').forEach(animateCount);
     fragments(slides[index]).forEach((f) => f.classList.toggle('is-visible', revealAll));
     // Progress, like the slide numbers, is measured within the current part of the deck.
     const group = Array.from((slides[index].closest('.part') || deck).querySelectorAll('.slide'));

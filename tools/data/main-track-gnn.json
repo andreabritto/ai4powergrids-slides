@@ -1,0 +1,26 @@
+{
+  "_about": "Main-conference (peer-reviewed tracks) Sydney papers whose core method is a graph neural network / graph-learning architecture: GNNs, GCNs, GATs, graph transformers, graph embedding/representation learning, message passing, spatio-temporal or federated graph learning, etc. Built the same way as main-track-physics-informed.json: the keyword rule used elsewhere in this deck ('graph neural network(s)', 'GNN(s)', 'graphsage', 'graph transformer/ode/network(s)', 'message passing') - 73 papers - undercounts papers phrased as 'graph convolutional network / GCN', 'graph attention network / GAT', 'graph learning', 'graph embedding', or just 'graph-based' without the word 'network'. A broadened net found 25 extra candidates, read one by one; 4 were excluded because the graph is not a learned neural-network model: two use 'graph' in a non-ML sense (coordination game theory on a bipartite supply/demand graph; classical scenario-reduction optimization that only mentions 'graph' incidentally), and two use graphs only as a retrieval/generation data structure without a neural graph-learning component (planar graph generation via RL+grammars; GraphRAG's retrieved evidence graph for an LLM, not a trained graph model).\n\nNet effect: main_count rises from 73 (1.22%) to 94 (1.57%). Workshop count is unaffected by the broadened net (still 2 of 31, 6.5%) - both workshop GNN papers already use the literal phrase. So the true gap is roughly 4x, not the ~5.4x implied by the narrow rule alone.",
+  "title_contains": [
+    "CHORD: Cross-Model Hallucination Detection via Relational Graph Discrimination",
+    "MixScentNet: A Multiscale Graph-based Framework for Predicting Scent Mixture Perception",
+    "FC-DGCN: Deep Graph Convolutional Network for Face Clustering and Recognition",
+    "Towards Generalist Graph-Level Anomaly Detection",
+    "Graph Learning from Label Proportions using Topology-Aware Pseudo Labeling",
+    "Beyond Node Sequences: Relational Diffusion for Unified Graph Learning",
+    "Learning Pseudo-Riemannian Manifolds for Heterophilic Graphs via Graph Signature",
+    "Prototype-Aligned Multi-View Graph Learning for EHR Prediction",
+    "Fractal-G: Topology-Aware Heterogeneous Graphs for Medical Image Segmentation",
+    "Heterogeneous Graph Federated Learning with Structure-Aware Data-Free Distillation",
+    "Can Complementary Signals Bridge Similarity Islands",
+    "Interaction-Aligned Robot Learning from Human Videos with Structured Graph Modeling",
+    "Neighbor-Aware Snapshot-Based Temporal Graph Learning",
+    "Dynamic Regulatory Graph Learning for Histology-to-Spatial Transcriptomics",
+    "GATE-AD: Graph Attention Network Encoding for Few-Shot Industrial Visual Anomaly Detection",
+    "Return to Basics: Very Simple Graph Contrastive Learning via Noise Cancellation Principle",
+    "UFO: A Unified Flow-Oriented Framework for Robust Continual Graph Learning",
+    "Revisiting Autoregressive GCNs for Vehicle Routing Problems",
+    "FedCAG: Federated Causality-Aware Graph Learning for Multi-Cloud Workload Forecasting",
+    "Efficient Memory Crystallization for Graph Learning under Non-Stationary Distribution Shifts",
+    "One-Shot Federated Graph Learning via High-Fidelity Proxies"
+  ]
+}

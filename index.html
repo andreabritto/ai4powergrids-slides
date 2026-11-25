@@ -96,6 +96,19 @@
     <div class="slide__num"></div>
   </section>
 
+  <!-- Data: how rare power & energy papers are at NeurIPS (moved early as the strongest hook) -->
+  <section class="slide slide--center">
+    <div class="slide__brand"><span><img src="assets/favicon.svg" alt="" /><strong>AI4PowerGrids</strong> · NeurIPS 2026</span><span>Opening remarks</span></div>
+    <h2>Power &amp; energy are nearly invisible at NeurIPS</h2>
+    <div class="wc-drama">
+      <div class="wc-drama__beat">
+        <div class="wc-drama__num" id="wc-pct">&nbsp;</div>
+        <p class="wc-drama__label" id="wc-pct-label">&nbsp;</p>
+      </div>
+    </div>
+    <div class="slide__num"></div>
+  </section>
+
   <!-- Why AI4PowerGrids? -->
   <section class="slide">
     <div class="slide__brand"><span><img src="assets/favicon.svg" alt="" /><strong>AI4PowerGrids</strong> · NeurIPS 2026</span><span>Opening remarks</span></div>
@@ -130,7 +143,7 @@
   <!-- Data: what the accepted papers are about -->
   <section class="slide">
     <div class="slide__brand"><span><img src="assets/favicon.svg" alt="" /><strong>AI4PowerGrids</strong> · NeurIPS 2026</span><span>Opening remarks</span></div>
-    <h2>What the accepted papers are about</h2>
+    <h2 id="wa-title">What the accepted papers are about</h2>
     <p class="an-sub">Primary problem area of each of the <strong data-wd="meta.n_workshop"></strong> accepted papers.</p>
     <div id="wa-areas" class="area-list"></div>
     <div class="an-datastrip"><div class="an-datastrip__h">What data the papers use</div><div id="wa-data" class="stk"></div></div>
@@ -141,17 +154,24 @@
   <!-- Data: how the papers differ from the NeurIPS main conference -->
   <section class="slide">
     <div class="slide__brand"><span><img src="assets/favicon.svg" alt="" /><strong>AI4PowerGrids</strong> · NeurIPS 2026</span><span>Opening remarks</span></div>
-    <h2>How our papers differ from the main track</h2>
-    <p id="wc-finding" class="an-finding"></p>
-    <div id="wc-cards" class="wc-cards"></div>
-    <p class="an-note">Share of papers about each topic (keyword in the title, or at least twice in the abstract; same rule for both). Robust = significant under that rule and under &ldquo;any single mention&rdquo;; suggestive = under one of them. With 2&ndash;4 workshop papers per topic, read direction, not precision.</p>
+    <h2 id="wc-title">How our papers differ from the main track</h2>
+    <div class="wc-themes">
+      <p class="an-sub">Share of papers using each method, our workshop vs. the main track:</p>
+      <div class="an-legend">
+        <span><i class="an-swatch an-swatch--ws"></i><span>Our workshop (<span data-wd="meta.n_workshop"></span> papers)</span></span>
+        <span><i class="an-swatch an-swatch--main"></i><span>Main track (<span data-wd="meta.n_main"></span> papers)</span></span>
+        <span><strong class="an-star">&#9679;</strong> significant both ways &middot; <strong class="an-star">&#9675;</strong> significant one way</span>
+      </div>
+      <div class="cmp cmp--roomy" id="wc-themes-rows"></div>
+      <p class="an-note" id="wc-note"></p>
+    </div>
     <div class="slide__num"></div>
   </section>
 
   <!-- Data: how the papers did on the CFP domain checklist -->
   <section class="slide">
     <div class="slide__brand"><span><img src="assets/favicon.svg" alt="" /><strong>AI4PowerGrids</strong> · NeurIPS 2026</span><span>Opening remarks</span></div>
-    <h2>Our own checklist: how the papers did</h2>
+    <h2 id="wk-title">Our own checklist: how the papers did</h2>
     <p class="an-sub">Authors' answers to the five domain-checklist items in our call for papers.</p>
     <div class="an-legend">
       <span><i class="an-swatch an-swatch--y"></i>Addressed</span>
@@ -408,7 +428,7 @@
     <ol class="questions questions--answers">
       <li class="fragment"><span class="muted">Gaps between ML research and real-world grid needs</span><br />Good on average isn't safe in the control room: several papers meet nearly every constraint yet still take an infeasible or unsafe action.</li>
       <li class="fragment"><span class="muted">Missing benchmarks, datasets and evaluation practices</span><br />18 of our 31 papers train on simulated data only, and results don't always travel: rankings flip on new grids, and speed-ups depend on the baseline.</li>
-      <li class="fragment"><span class="muted">How the ML and power systems communities can collaborate</span><br />The results that hold up pair ML with grid engineering: physics, solvers, repair steps, AC checks. Operators hold what ML can't simulate (real data, failure criteria, verifiers), yet only 13% of papers have an industry or utility co-author.</li>
+      <li class="fragment"><span class="muted">How the ML and power systems communities can collaborate</span><br />The results that hold up pair ML with grid engineering: physics, solvers, repair steps, AC checks. Operators hold what ML can't simulate (real data, failure criteria, verifiers).</li>
     </ol>
     <div class="slide__num"></div>
   </section>
