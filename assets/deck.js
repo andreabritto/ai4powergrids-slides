@@ -108,6 +108,36 @@
   // Hide hints after a few seconds.
   setTimeout(() => document.body.classList.add('hint-gone'), 4000);
 
+  // Live clock (Sydney time) shown on break/holding slides.
+  const clockValue = document.querySelector('.hold-clock__value');
+  if (clockValue) {
+    const clockFormat = new Intl.DateTimeFormat('en-AU', {
+      timeZone: 'Australia/Sydney',
+      hour: 'numeric',
+      minute: '2-digit',
+      hour12: true,
+    });
+    // e.g. "3:47 pm" -> "3:47pm", to match the deck's compact 12-hour style elsewhere.
+    const tickClock = () => { clockValue.textContent = clockFormat.format(new Date()).replace(/\s/g, '').toLowerCase(); };
+    tickClock();
+    setInterval(tickClock, 1000);
+  }
+
+  // Bottom-bar rotator: cross-fades between panes (e.g. "Coming up" and a sponsor
+  // callout) every few seconds. Independent per .hold-rotator, so adding more panes
+  // or rotators elsewhere just works.
+  document.querySelectorAll('.hold-rotator').forEach((rotator) => {
+    const panes = Array.from(rotator.querySelectorAll('.hold-rotator__pane'));
+    if (panes.length < 2) return;
+    let active = panes.findIndex((p) => p.classList.contains('is-visible'));
+    if (active < 0) active = 0;
+    setInterval(() => {
+      panes[active].classList.remove('is-visible');
+      active = (active + 1) % panes.length;
+      panes[active].classList.add('is-visible');
+    }, 7000);
+  });
+
   window.addEventListener('resize', fit);
   function fromHash() {
     const h = decodeURIComponent(location.hash.slice(1));

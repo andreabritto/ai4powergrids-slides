@@ -1,0 +1,18 @@
+{
+  "_about": "Main-conference papers whose PRIMARY topic is power & energy systems (grids, electricity markets, energy storage/batteries, building energy). Built by hand-reviewing (a) 67 papers with any power/energy keyword in the title or abstract and (b) a scan of 104 titles containing grid/electric/energy/power/load/wind/solar/weather-type words. Keyword matching alone was unreliable (false hits such as 'nuclear norm', 'battery of tests', 'PV' = page views). Each entry is a unique substring of the paper's title; tools/build_workshop_data.py checks every entry matches exactly one paper. Likely a small undercount: papers that only use a grid problem as one test case were NOT counted (e.g. AT-SKM-Net, CONSTRAINER, Masked Sobolev Training for Feasibility-Reliable Optimization Proxies, Learning Chance-Constrained MDPs with Bellman Distributional Certificates, probabilistic computing-workload forecasting for data centers). Fusion/plasma-control and materials-for-batteries papers were also excluded.",
+  "title_contains": [
+    "GridDiffuser:",
+    "DC2Grid:",
+    "NOCE-Net",
+    "FlowBatt:",
+    "The Smart Buildings Control Suite",
+    "MINEGRID:",
+    "DGRAF:",
+    "NeuralBES:",
+    "ADA: Resolving Attribution Ambiguity",
+    "Certified Single-Level Reformulation for Tri-Level Cyber-Physical Grid Security",
+    "RESCAST-100K",
+    "From the Sphere to the Hill",
+    "Reconciling Operational Energy Trilemma"
+  ]
+}

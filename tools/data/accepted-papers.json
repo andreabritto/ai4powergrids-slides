@@ -1,0 +1,425 @@
+[
+  {
+    "forum_id": "X1s5liXmdi",
+    "title": "Benchmarking CPU, GPU, and ML Power-Flow Solvers from 14 to 70,000 Buses",
+    "keywords": [
+      "ac powerflow",
+      "machine learning",
+      "GPU computing",
+      "gpusim2grid"
+    ],
+    "tldr": "We benchmarked 12 different methods (7 on CPU, 2 on GPU and 3 from machine learning) to perform ac powerflow on 15 different grids (14 buses to 70,000 buses) and found out that machine learning is not necessarily faster than physics based methods.",
+    "abstract": "Learned surrogates for power-flow (PF) computation are usually motivated by speed, compared against a single CPU-based baseline. We show this comparison is fragile: across 7 open-source CPU-based solvers evaluated on identical inputs, throughput varies by roughly 2.5–3 orders of magnitude, so the choice of baseline alone can flip the conclusion. We build a benchmark spanning 9 physics-based solvers -- 7 CPU-based and 2 GPU-based, including a new batched GPU solver, gpu-0DCD -- and 3 published ML surrogates, evaluated under a shared, independently implemented KCL-mismatch check across 15 grids from 14 to 70,000 buses. On the PF task itself, a sufficiently parallelized CPU solver or gpu-0DCD matches or exceeds the throughput of the ML surrogates we test while remaining orders of magnitude more accurate; we find no evidence that these GNN-style surrogates are yet competitive for PF specifically, though prior work reports genuine gains on related but more combinatorial tasks such as optimal power flow or power grid control. Beyond this finding, we hope the benchmark suite -- code and reference evaluator released at an anonymized repository -- helps close a broader reproducibility gap in this space, where batched GPU-based PF solvers are rarely open-sourced or evaluated against a common set of baselines.",
+    "presentation": "Oral"
+  },
+  {
+    "forum_id": "MlSQ7ZNHOL",
+    "title": "FLARE: Physics-Grounded Evaluation of Language-Model Agents for Feeder Restoration with Degraded Observations",
+    "keywords": [
+      "Language-Model Agents",
+      "Distribution-Grid Restoration",
+      "Physics-Grounded Benchmarking",
+      "Degraded Observations"
+    ],
+    "tldr": "FLARE benchmarks LLM agents for feeder restoration under degraded observations, revealing strong average performance but severe failure tails and a critical need for physics-based safety guards.",
+    "abstract": "Restoring service after distribution-grid faults requires decisions from incomplete and conflicting information while respecting electrical constraints. Addressing this need, we introduce FLARE (Feeder-Level Agent Restoration Evaluation), a physics-grounded benchmark for post-isolation feeder restoration. FLARE contains 800 AC-feasible cases across five observation settings and allows agents to gather evidence, evaluate switches, and perform restoration actions under fixed operational limits. We evaluate five instruction-tuned models over 78,750 episodes, including topology, distributed-generation, and loading shifts. Mean normalized regret ranges from 0.082 to 0.148. Although every model has zero median regret, P95 regret ranges from 0.814 to 1.000, revealing an important failure tail. Shadow replay shows that 96.4% of 15,706 guard-rejected actions would have caused a physical violation. FLARE enables reproducible evaluation of language-model-based restoration support while emphasizing the need for external safety checks. Code is available at https://github.com/dr-pandit-69/FLARE-neurips",
+    "presentation": "Oral"
+  },
+  {
+    "forum_id": "ENjN72fQWM",
+    "title": "Learning Adaptive Topology-Aware Line Margins for AC Optimal Power Flow under Forecast Uncertainty and Distribution Shift",
+    "keywords": [
+      "optimal power flow",
+      "adaptive risk",
+      "machine learning",
+      "uncertainty",
+      "renewables",
+      "solar",
+      "line margins",
+      "kappa"
+    ],
+    "tldr": "A machine learning approach for adaptive line margin setting under solar uncertainty during AC Optimal Power Flow",
+    "abstract": "Power-system operation is increasingly exposed to weather-driven uncertainty as variable renewable generation expands. Fixed transmission margins can be either unnecessarily conservative or insufficiently secure. We propose a learning-augmented strategy that adapts line margins before each AC optimal power flow (AC-OPF), using offline AC supervision and selectively invoking online scenario sampling for uncertain decisions. On a synthetic GB-inspired seven-bus network exposed to solar forecast uncertainty, the hybrid achieves 94.7\\% realised AC feasibility while reducing objective by 7.5\\% and increasing feasibility by 1.9 percentage points relative to a fixed conservative margin. Under extreme solar uncertainty it remains 12.3\\% cheaper and 1.7 points more feasible. The results show that adaptive state-dependent transmission margins can improve the economic and security trade-off while retaining conventional AC-OPF for dispatch.",
+    "presentation": "Oral"
+  },
+  {
+    "forum_id": "vI2EDf8wqw",
+    "title": "Toward Out-of-Distribution Generalization in Neural AC Power Flow",
+    "keywords": [
+      "out-of-distribution generalization",
+      "graph neural networks",
+      "AC power flow",
+      "physics-informed machine learning",
+      "power systems",
+      "scale transfer",
+      "data augmentation",
+      "zero-shot transfer",
+      "surrogate modeling",
+      "benchmarking"
+    ],
+    "tldr": "Physics-informed losses and branch-value perturbation reliably improve zero-shot transfer of GNN AC power flow models from small IEEE grids to an unseen 500-bus system, while multi-grid training and random line/generator dropout do not.",
+    "abstract": "Growing uncertainty in power system operations from renewables integration, extreme weather, and data center loads challenges the reliability of traditional power flow solvers at scale. Machine learning-based proxies are a potentially promising alternative, but the prohibitive cost of generating training data for large grids makes out-of-distribution generalization a key capability for deployment; currently, models trained on small grids lack that capability. In this work, we systematically evaluate how physics-informed losses, multi-grid training, and perturbation-based data augmentation improve the zero-shot transfer of three graph neural network-based power flow models from smaller systems to a larger, unseen 500-bus system. We find that (1) physics-informed losses improve transfer relative to purely supervised objectives; (2) multi-grid training on smaller systems matches the best single grid but does not close the gap to target-grid training; (3) perturbation-based augmentation on edge attributes improves transfer by up to 54.6\\%; and (4) random line/generator dropout does not consistently improve performance.",
+    "presentation": "Oral"
+  },
+  {
+    "forum_id": "Jz5OCukVUI",
+    "title": "AutoB2G: Agentic Simulation and Reinforcement Learning for Spatio-Temporal Grid-Interactive Building Control",
+    "keywords": [
+      "Building energy system",
+      "power system analysis",
+      "simulation environment",
+      "large language model",
+      "multi-agent framework"
+    ],
+    "abstract": "Grid-interactive building control can improve demand-side flexibility, but realistic evaluation requires coordinated co-simulation of buildings, reinforcement learning (RL), and distribution grids. Translating user intent into executable co-simulation workflows is labor-intensive, requiring the manual integration and configuration of heterogeneous simulators and interfaces. We introduce AutoB2G, a grid-aware building-grid co-simulation environment integrating CityLearn V2 with Pandapower and OpenDSS. It supports balanced and three-phase unbalanced grid simulation and a broad range of grid-side evaluation metrics. AutoB2G organizes simulation components as a directed acyclic graph (DAG), explicitly encoding module dependencies and execution order for dependency-aware retrieval and composition. Building on this structure, we develop a large language model (LLM)-based agentic framework that automatically retrieves, composes, executes, verifies, and repairs simulation pipelines from natural-language task descriptions. Experiments on realistic distribution networks show improved reliability and executability of complex building-grid workflows, demonstrating the potential of agentic LLMs for scientific simulation orchestration in energy systems.",
+    "presentation": "Poster"
+  },
+  {
+    "forum_id": "wTbQ6AU3K2",
+    "title": "Benchmarking LLM Bidding Agents in Electricity Markets: Hour-Specific Pricing and Experience Effects",
+    "keywords": [
+      "Electricity market; AI agent; power system;"
+    ],
+    "abstract": "LLM bidding agents are an increasingly plausible presence in electricity markets,\nyet no prior work has calibrated LLM bidding prices against hourly competitive\nand joint-profit-maximizing references in electricity markets, or examined whether\naccumulated market exposure shifts that position. We develop a benchmark com-\nbining a controlled uniform-price market, exact hourly economic references, a\nnormalized price index φ (0 = competitive; 1 = joint-profit maximizing), and a\nshared-history base–stress–return protocol with a no-stress counterfactual. Agents\nreceive full price history and profit-maximizing instructions with chain-of-thoughts\nreasoning. Two findings from a five-firm test case stand out. First, the peak-demand\nhour (H14) reaches φ14 = 0.907, far above the hourly pure-Nash-equilibrium up-\nper bound of 0.569; the daily average ¯φ = 0.330 blends 24 hourly outcomes\nand conceals this peak-hour concentration. Second, high-load exposure leaves a\npersistent gap of +0.068 in daily φ and +0.028 at H14 after conditions normalize;\nthe low-load effect dissipates. hese outcomes do not establish15 collusion or equi-\nlibrium convergence; they show that prices produced by AI bidding agents depend\njointly on hour-specific pivotality and accumulated market history, both invisible\nto standard aggregate monitoring.",
+    "presentation": "Poster"
+  },
+  {
+    "forum_id": "1YrqsmcvV9",
+    "title": "Beyond Average Error: SpikeBench-PJM for Real-Time Electricity Price Forecasting",
+    "keywords": [
+      "Real-Time Electricity Price Forecasting",
+      "Price Spike Forecasting",
+      "Benchmarking",
+      "Time-Series Foundation Models",
+      "Multimodal Forecasting"
+    ],
+    "tldr": "We propose SpikeBench-PJM, a unified benchmark for real-time electricity price forecasting that emphasizes price spikes and reveals performance differences between average and spike evaluation.",
+    "abstract": "Real-time (RT) electricity price forecasting is more challenging than day-ahead forecasting because RT markets operate closer to physical delivery, with the difficulty particularly pronounced during price spikes. Although numerous forecasting models have been developed for electricity prices, existing studies primarily emphasize average predictive accuracy and provide limited evaluation of extreme-price regimes. We introduce SpikeBench-PJM, a unified benchmark for multi-horizon PJM RT price forecasting with explicit spike-aware evaluation. SpikeBench-PJM defines causally aligned information regimes and systematically evaluates lightweight forecasting models, pretrained time-series foundation models, and multimodal models. Our results show that the value of exogenous information depends strongly on both the information type and the evaluation regime, and that model rankings can differ between average-error and spike-focused evaluation. Pretrained time-series foundation models provide competitive performance but do not consistently outperform lightweight baselines, while fine-tuning on PJM data generally improves over zero-shot forecasting. Multimodal experiments further indicate that operational text can provide additional predictive value, particularly after task-specific adaptation and for spike-focused forecasting. These findings highlight the importance of evaluating real-time electricity price forecasting beyond average error.",
+    "presentation": "Poster"
+  },
+  {
+    "forum_id": "3MfnXreTJZ",
+    "title": "Beyond Price Signals: Coordinated Wholesale Market Participation for Flexible Data Centers",
+    "keywords": [
+      "Power-system simulation",
+      "electricity markets",
+      "price-forming demand",
+      "data center flexibility",
+      "demand response",
+      "power-system balancing",
+      "renewable integration",
+      "digital twins",
+      "multi-agent reinforcement learning"
+    ],
+    "tldr": "Data centre participation in wholesale markets, endogenous pricing, RL controller, lower electricity costs and system balance improved.",
+    "abstract": "Data-center (DC) flexibility is typically optimised against exogenous electricity prices, ignoring the fact that real wholesale-market participation requires sequential decisions across multiple timescales. The DC is a market participant and can affect prices, especially in marginal markets such as the balancing market. We introduce a three-level reinforcement-learning controller that coordinates a detailed digital twin of a DC with an endogenously cleared, full-asset electricity-market simulation. The controller carries workload, thermal state, and prior market commitments across each decision stage, allowing it to shift computation and cooling while managing procurement across the three markets. Across five independent training runs, the full controller reduces mean effective DC electricity cost by 16.1% on a held-out set, compared with 12.3% for the strongest rule-based controller. Layer ablations show that the full three-layer RL controller outperforms variants that omit intraday market decisions, real-time balancing control, or both. The full controller's real-time actions are directionally aligned with renewable forecast imbalances and yield a small reduction in absolute system imbalance. These results indicate that a DC acting to reduce its own electricity costs can also support grid balancing.",
+    "presentation": "Poster"
+  },
+  {
+    "forum_id": "d1ct5ODpbF",
+    "title": "Causal Models for Electricity Markets and Power Grid Congestion",
+    "keywords": [
+      "Causal AI",
+      "Shapley Flow",
+      "Redispatch",
+      "Energy Market"
+    ],
+    "abstract": "Machine learning models are mostly assessed based on their performance metrics, while they ideally support interventions. For power system operation and planning, these could range from utilising a different transmission line to introducing a price cap on gas to limit electricity prices. We argue that causal machine learning provides a principled framework for data-driven modelling in power grids, as it makes domain knowledge explicit, exposes modelling assumptions and quantifies the effect of interventions. We demonstrate this approach on two distinct use cases: First, we demonstrate how structural causal models for French and Spanish day-ahead markets are used to derive causally consistent explanations. Furthermore, we reproduce the effect of the Iberian gas-price cap on the electricity price in Spain, in agreement with a mechanistic market model. Second, we study the congestion of the German transmission grid. Redispatch needs are explained via the spatial distribution of renewable generation and residual loads of neighbouring countries on redispatch. Both models can be queried under conditions never observed in training and might inspire further causally consistent explanations for applications of artificial intelligence in power grids.",
+    "presentation": "Poster"
+  },
+  {
+    "forum_id": "KyygiwswG2",
+    "title": "Closing the Accuracy Gap in Electrical Model-Free OPF with Concurrent Voltage Estimation",
+    "keywords": [
+      "out of distribution",
+      "machine learning",
+      "optimal power flow",
+      "rooftop PV",
+      "smart meter data",
+      "low-voltage networks"
+    ],
+    "tldr": "A paper that discusses how to close the accuracy gap from ML prediction to optimization in PV-rich low-voltage networks.",
+    "abstract": "In low-voltage (LV) networks with high rooftop photovoltaic (PV) penetration, PV can push voltages above their limits, which distribution companies manage by curtailing customers' PV generation with active power setpoints. Model-based optimal power flow (OPF) computes these setpoints but requires an accurate electrical model of the LV network, such as line impedances and topology, which distribution companies rarely have. Electrical model-free OPF instead embeds a machine-learning (ML) model, trained purely on smart meter data, that calculates each customer's voltage from their active and reactive power and the transformer voltage. However, an accurate voltage model does not necessarily translate into good optimization decisions: trained on normal operation, the ML model is evaluated by the optimization at operating points beyond its training distribution, so near-perfect accuracy on historical data does not guarantee accurate setpoints. The existing electrical model-free OPF worsens this by holding the transformer voltage fixed, although this voltage falls as PV is curtailed, so the ML model receives a value inconsistent with the curtailed operating point. We address this gap and propose an electrical model-free OPF with concurrent voltage estimation (CVE-OPF), which estimates the transformer voltage within the optimization using a linear-regression (LR) model. On a realistic three-phase Australian LV network (146 customers, synthetic 5-minute smart meter data, 100\\% PV, three backbone impedances), we evaluate two CVE-OPF variants, with a neural-network (NN) or an LR customer-voltage model, and the existing electrical model-free OPF against model-based OPF and power-flow simulation, on voltages and setpoints. The customer-voltage models are near-perfect on historical data but lose accuracy inside the optimization. CVE-OPF narrows this loss, yielding more accurate setpoint decisions. With the more robust NN customer-voltage model, CVE-OPF keeps the setpoint $R^2$ at 0.60--0.76 across impedances, against at most 0.49 with a fixed transformer voltage.",
+    "presentation": "Poster"
+  },
+  {
+    "forum_id": "4WsNqMTkkb",
+    "title": "Compositional Power System Dynamic Model Using Causality-Aware Physics-Informed DeepONet",
+    "keywords": [
+      "Physics-Informed DeepONet; Physics-Informed Neural Network; Topology Optimization; Dynamic Security"
+    ],
+    "tldr": "We develop a full-horizon MILP composition of causal component operators and network physics for dynamic surrogate modeling, with applications in topology optimization in power systems.",
+    "abstract": "Component surrogates that are accurate under given terminal voltage signals fail after being applied to a new network. We propose a full-horizon MILP-composition approach to overcome this gap by combining physics-informed deep operator networks with causality for fourth-order synchronous generators. The operator is trained on a 39-bus network with different line open topologies and various branch parameters, then evaluated on held-out networks. For the generalization capability test in held-out samples, with the true voltage trajectory supplied, $3.00{\\times}10^{-2}$ p.u. of MAE for current magnitude is achieved. The voltage trajectories are unknown unless a time-domain simulation (TDS) is conducted, so an MILP is formulated to couple voltage-current through AC network equations and operator's input and output. With the voltage trajectory not supplied, $5.32{\\times}10^{-2}$ p.u. of MAE for current magnitude is obtained.",
+    "presentation": "Poster"
+  },
+  {
+    "forum_id": "itO7SS3Y5n",
+    "title": "Cross-Market Meta-Learning for Electricity Price Forecasting",
+    "keywords": [
+      "Electricity price forecasting",
+      "meta-learning",
+      "cross-market generalization"
+    ],
+    "abstract": "Day-ahead (DA) electricity price forecasting is usually posed per market, with a separate model fitted to each grid's own history. This caps accuracy: statistical and tree-based baselines saturate, while higher-capacity sequence models need more training data than a single market's few years of hourly prices can supply. Such methods also treat each node as an independent series, discarding the spatial dependencies induced by network topology and congestion. Because price formation across independent system operators (ISOs) is driven by shared physics and largely common market design, we instead treat cross-market history as a pretraining corpus. We present MetaGrid, a topology-aware transformer, meta-trained across markets so that a single zone-count-independent parameter set adapts to an unseen grid. On a leak-free benchmark of five U.S. ISOs, where every model receives the same prices, DA load forecasts and calendar features, MetaGrid attains the lowest average MAE, improving on the best baseline by 3.1\\% and on the same architecture trained from scratch by 7.7\\%.",
+    "presentation": "Poster"
+  },
+  {
+    "forum_id": "ZEJlvALCeO",
+    "title": "DERBench: A Benchmark for Evaluating LLMs on Distributed Energy Resource Operations",
+    "keywords": [
+      "distributed energy resources",
+      "large language models",
+      "benchmark",
+      "power systems",
+      "LLM evaluation",
+      "agentic evaluation",
+      "LLM-as-a-judge"
+    ],
+    "tldr": "DERBench evaluates 11 frontier LLMs on 174 distribution-grid DER tasks across 4 difficulty tiers, from retrieval to agentic operation",
+    "abstract": "Distributed energy resources (DERs) turn distribution-grid operation into a coupled planning, monitoring, and control problem: an interconnection recommendation, a state estimate, or a dispatch action must be consistent with feeder conditions and operating limits. Large language models (LLMs) are increasingly being explored for these workflows, yet existing evaluations rely heavily on question answering and thus conflate knowledge with the ability to execute operational tasks. We introduce **DERBench**, a unified multi-tier benchmark for evaluating LLMs on DER operations across **174 tasks, 9 operational categories, and 4 tiers**: knowledge retrieval, contextual reasoning, executable modeling, and multi-turn agentic operation. Each task uses a pre-specified, tier-matched scoring mechanism: answer keys, sandboxed execution against power-flow and optimization references, environment scoring for agentic episodes, and dual-judge evaluation only for open text. We evaluate **11 frontier models from 9 providers** zero-shot. All models exceed **83.0\\%** on knowledge retrieval, while L3 executable modeling spans **58.9-89.8\\%** and reorders the field relative to retrieval. L4 agentic outcomes span **80.2-93.5\\%**; these scores use a different task set and scoring mechanism than L3. Uncertainty handling remains the weakest process dimension. Human review of **482 disagreements across 4,797 dual-judged criterion instances** shows that unanimous judge agreement under-credits open-text responses, shifting retrieval-tier means by **4.0 points**; repeated runs, prompt perturbations, and alternative grading rules leave model orderings largely stable. Dataset and code are available at: https://github.com/shreyasavant/DERBench.",
+    "presentation": "Poster"
+  },
+  {
+    "forum_id": "oeByqJX0Ft",
+    "title": "Decentralized Model-Free Voltage Calculation Using Neighboring Smart-Meter Data",
+    "keywords": [
+      "Model-free voltage calculation",
+      "decentralized voltage calculation",
+      "deep neural network",
+      "smart-meter data",
+      "low-voltage distribution networks"
+    ],
+    "abstract": "The increasing penetration of distributed energy resources (DERs) challenges voltage regulation in low-voltage (LV) distribution networks, where detailed network models and feeder-wide measurement infrastructure are often unavailable. Model-free voltage calculation based on machine learning (ML) offers an alternative by exploiting smart-meter data. However, existing ML-based approaches are centralized and require smart-meter data of all customers, limiting their applicability when full information is unavailable. This paper proposes a decentralized model-free approach that uses a deep neural network (DNN) to calculate the voltage of a target customer using only its own smart-meter data and a limited number of neighboring customers. The proposed approach requires neither knowledge of the network topology nor access to feeder-wide measurements, reflecting practical real-world conditions. Its performance is evaluated for different numbers of neighboring customers under varying PV and EV penetration levels. Results show that larger neighborhoods generally improve voltage calculation accuracy. This highlights a trade-off between voltage calculation accuracy and the level of customer data sharing, while indicating that customer selection may influence accuracy. However, accuracy decreases at higher PV and EV penetration levels.",
+    "presentation": "Poster"
+  },
+  {
+    "forum_id": "iVNMmf8YGr",
+    "title": "Deep Learning-Accelerated Shapley Value for Fair Allocation in Power Systems at Real-World Grid Scale",
+    "keywords": [
+      "Shapley value",
+      "fair allocation",
+      "cooperative game",
+      "surrogate model",
+      "KernelSHAP",
+      "optimal power flow",
+      "carbon emission responsibility",
+      "power systems"
+    ],
+    "tldr": "SurroShap makes Shapley-based fair allocation fast and accurate at real grid scale by pairing KernelSHAP sampling with a DNN surrogate of the OPF-based characteristic function, with a computable error bound.",
+    "abstract": "Fairly allocating costs, benefits, and emissions among the entities of a power system is a recurring operational task, and the Shapley value is its axiomatic gold standard. It is rarely used because two costs compound: the number of coalitions grows as $2^n$, and computing the characteristic function of each coalition is itself expensive, since in power systems it is usually the outcome of an optimization such as an optimal power flow (OPF). We propose SurroShap, which pairs KernelSHAP coalition sampling with a deep neural network surrogate of the characteristic function and thereby addresses both costs at once for any cooperative game whose coalition values can be labeled offline. We derive a bound showing that time-averaged SurroShap allocations are $\\varepsilon$-close to exact Shapley values, with $\\varepsilon$ governed by the surrogate's mean bias, and give a practical estimator for the bound. Using carbon emission responsibility with an OPF characteristic function as the showcase, we evaluate on nine systems from 26 to 1,951 entities. On the IEEE 30-bus system, where exact Shapley values are tractable, the cumulative error of SurroShap falls to 0.17% after 336 allocation rounds, below the theoretical bound of 0.37%. On the 1,951-entity Texas 2000-bus system, SurroShap completes one allocation in 3.17 minutes, inside a 5-minute settlement window and $10^4$-$10^5\\times$ faster than KernelSHAP with OPF evaluations. We verify the approach under full AC OPF and report where it is weaker: single-period and per-entity errors, and the fixed topology.",
+    "presentation": "Poster"
+  },
+  {
+    "forum_id": "1dzlOIrfbd",
+    "title": "Diffusion-based Random Attack Generators for Interdiction Analysis in Electric Power Systems",
+    "keywords": [
+      "Power System Interdiction",
+      "Diffusion Models",
+      "Bernoulli Noise",
+      "Network Vulnerability Analysis"
+    ],
+    "tldr": "We propose a diffusion-based random attack generator that can quickly generate attacks more severe than those trained upon and is trained using a regularized loss function containing the maximum load delivery problem.",
+    "abstract": "A diffusion-based learning approach is proposed to train a Diffusion-based Random Attack Generator (DRAG) in the context of interdiction analysis for electric power systems.  The DRAG is trained on solutions to an interdiction optimization problem that identifies worst-case attacks (or interdictions) that disrupt the adversary's operation.  It is conditioned on the continuous demand of the power system and intends to generate random severe sparse attacks in a discrete space representing network components to be attacked (or interdicted).  The proposed approach introduces a regularization term in the loss function that represents the maximum-load delivery problem, effectively rendering the loss minimization problem a variant of the interdiction problem itself. The regularized loss improves the performance of the DRAG and allows it to produce severe attack samples not seen in training.  The resulting DRAG is able to generate severe attacks more quickly than solving the interdiction optimization problem.  It additionally mimics the random behavior of a true adversary, making it a useful tool for analyzing power system defenses.  Examples are provided on the IEEE 300 bus test case.",
+    "presentation": "Poster"
+  },
+  {
+    "forum_id": "0xZpfoLgG2",
+    "title": "Extrapolating to Unseen Solar PV Levels: Physics-Informed Voltage Calculation in Low-Voltage Networks",
+    "keywords": [
+      "physics-informed neural networks",
+      "out-of-range extrapolation",
+      "augmented Lagrangian",
+      "constrained optimization",
+      "voltage calculation",
+      "low-voltage distribution networks",
+      "solar PV"
+    ],
+    "tldr": "In-range test error hides out-of-range failure. An NN within 0.19 V of two PINNs at the trained solar PV level understates the peak LV voltage by 37.7 V at unseen levels, where an augmented Lagrangian PINN beats a fixed penalty weight.",
+    "abstract": "Residential rooftop solar photovoltaic (PV) systems raise customer voltages in low voltage (LV) networks. Customer voltages must remain within statutory limits, set to ensure the adequate operation of the network and the equipment connected to it, so distribution companies need to know how much more PV a network can host. Answering that means calculating voltages at unseen PV levels, beyond any recorded to date. This calculation typically requires detailed LV electrical models, which are often unavailable or inaccurate for distribution companies, so no power flow can be run. Machine learning models such as neural networks (NNs), trained on smart-meter data (active and reactive power [$P,Q$], and voltage magnitude [$V$]), remove that requirement, but the unseen PV levels lie outside the range present in the training data, so the NN must extrapolate and calculates incorrect voltages.\n\nTwo Physics-Informed Neural Network (PINN) formulations are compared, enforcing three relations among the NN's own voltage sensitivities, its derivatives with respect to $P$ and $Q$: a first-order Taylor approximation linking power and voltage changes, and the symmetry of both sensitivity matrices. None needs an electrical model. A weighted-loss (WL) PINN applies a fixed penalty weight, whereas an augmented Lagrangian (AL) PINN penalizes violations beyond a tolerance. Both are compared against a single-hidden-layer NN on a realistic Australian LV network of 126 customers, across low, medium and high impedance, using power-flow results as the benchmark. The models are trained at 25\\% PV penetration and evaluated up to 100\\%. There the NN misses a limit breach that both PINNs identify, while the AL-PINN locates the maximum voltage within 4.8 V against 10.9 V for the WL-PINN. Extrapolating to unseen PV levels is therefore possible without an electrical model, and tightening the AL-PINN's tolerance improves the calculation, whereas raising the penalty weight does not.",
+    "presentation": "Poster"
+  },
+  {
+    "forum_id": "xU6zTtvE5d",
+    "title": "FALCON-UC: Feasibility-Aware Learning for Network-Constrained Unit Commitment",
+    "keywords": [
+      "Network-constrained unit commitment",
+      "graph neural networks",
+      "learning-based optimization",
+      "mixed-integer optimization",
+      "feasibility repair"
+    ],
+    "tldr": "FALCON-UC combines a temporal-graph predictor with differentiable training repair and deterministic post-processing to rapidly generate constraint-aware commitment and dispatch schedules for large-scale network-constrained unit commitment.",
+    "abstract": "High commitment-prediction accuracy does not ensure that a learned unit-commitment schedule admits an operationally useful dispatch. We present FALCON-UC, which jointly predicts commitment and dispatch and incorporates direct-current (DC) network constraints through two distinct feasibility paths. During training, soft commitment probabilities define dispatch bounds, and a differentiable correction alternates power-balance adjustment, a power-transfer distribution factor (PTDF)-based branch-flow step, and box projection before loss evaluation. During validation and testing, deterministic commitment and dispatch heuristics reduce residual inconsistencies associated with minimum up/down-time, capacity, ramping, balance, and branch-flow constraints. On the evaluated 2383-bus instances, the complete FALCON-UC pipeline attains 99.43\\% commitment accuracy, a 1.3417 MW dispatch mean absolute error, and a 0.7241\\% mean absolute operating-cost difference relative to the solver reference. No dispatch-bound, branch-flow, or minimum up/down-time violations are observed at the stated tolerances and reporting precision; the maximum balance and ramping residuals are 0.0023 and 0 MW, respectively. End-to-end prediction and repair averages 0.0299 s per instance. In comparison, the unrepaired label-only endpoint exhibits severe worst-case violations despite 98.36\\% commitment accuracy.",
+    "presentation": "Poster"
+  },
+  {
+    "forum_id": "Ykdh7tOEeV",
+    "title": "FP-QF: A Matrix-Inversion-Free AC Power Flow Solver for Differentiable ML Pipelines",
+    "keywords": [
+      "AC-OPF",
+      "AC-PF solver",
+      "AC-OPF feasible",
+      "Machine Learning"
+    ],
+    "abstract": "Newton-Raphson (NR) is the de facto choice for enforcing AC power flow feasibility in machine-learning-for-OPF pipelines, but it requires Jacobian assembly and matrix factorisation at every iteration, making it expensive in differentiable training loops and sensitive to poor ML initialisations. We propose the Fixed-Point Quadratic-Form (FP-QF) solver: an iterative, matrix-inversion-free method that derives closed-form quadratic voltage updates at each bus. FP-QF integrates directly into an ML pipeline as either a post-processing step or a differentiable training layer. Experiments on IEEE 30- and 118-bus systems show reliable convergence and faster performance than Newton–Raphson when hot started from ML predictions.",
+    "presentation": "Poster"
+  },
+  {
+    "forum_id": "DplkHxuelO",
+    "title": "Ground Flash Density as a Function of Climate: Scenario-Conditioned Lightning Hazard with Calibrated Uncertainty",
+    "keywords": [
+      "Ground flash density; Lightning hazard; Climate change; Graph neural networks; Spatial machine learning; Uncertainty quantification."
+    ],
+    "tldr": "Rather than treating ground flash density as a fixed historical product, we model it as a climate-dependent quantity to produce future scenario-conditioned hazard maps.",
+    "abstract": "Ground flash density $N_G$---the quantity used by standards for overhead-line\nlightning performance and risk assessment---is typically represented as a fixed\nhistorical product. However, transmission assets operate for decades under\nchanging climatic conditions, while existing $N_G$ datasets provide no means of\nestimating how this quantity changes with climate. We instead treat $N_G$ as a\n\\textbf{function of climate state}: a graph neural network maps CMIP6 monthly\nclimatology to $N_G$, enabling the hazard layer to be evaluated under both\nhistorical and projected climates. The surrogate reconstructs held-out\nmunicipalities with an MAE of 2.15 (RMSE 2.91), compared with 5.11 for a\nnational-mean baseline, under a deliberately conservative whole-region holdout\nprotocol. To quantify predictive uncertainty, we combine MC dropout with\nconformal prediction and show that conditioning conformal calibration on\nextrapolation distance maintains near-nominal coverage while reducing interval\nwidths to nearly half near the training distribution. Applying the model to\nthree CMIP6 SSP scenarios produces scenario-conditioned $N_G$ layers indicating\na spatial redistribution of lightning hazard, with most municipalities\nexhibiting higher projected $N_G$ under warming. Although projected $N_G$\ncannot be validated directly from observations, the proposed framework enables\nclimate projections to be translated into scenario-conditioned estimates of\nlightning hazard.",
+    "presentation": "Poster"
+  },
+  {
+    "forum_id": "KM73JIAxMg",
+    "title": "Learning-Enhanced Column Generation for Large-Scale Bulk Dispatch Optimization",
+    "keywords": [
+      "Column Generation; Bulk Dispatch Optimization; Reinforcement Learning; Supervised Learning; Power System Optimization; Balancing Mechanism"
+    ],
+    "abstract": "The Balancing Mechanism plays a critical role in modern electricity markets by ensuring real-time balance between generation and demand through the coordinated dispatch of a massive fleet of Balancing Mechanism Units (BMUs). The resulting Bulk Dispatch Optimization (BDO) problem is a large-scale mixed-integer program with a block-angular structure, naturally amenable to Dantzig--Wolfe decomposition and column generation (CG). However, standard CG can require many iterations due to poor initial columns and greedy column selection that considers only immediate reduced-cost improvement.\n\nWe propose a learning-enhanced CG framework that addresses both bottlenecks. First, a \\emph{column pre-population} module predicts high-quality initial dispatch profiles and projects them onto the corresponding BMU feasible sets to warm-start the Restricted Master Problem (RMP). Second, we formulate iterative \\emph{column selection} as a Markov Decision Process over a heterogeneous bipartite representation of the RMP, enabling a reinforcement learning agent to select promising candidate columns for each BMU. Experiments on historical Great Britain Balancing Mechanism data show that the combined framework reduces CG iterations by 21.03\\% and total solving time by 15.77\\% relative to standard CG.",
+    "presentation": "Poster"
+  },
+  {
+    "forum_id": "n3XXTcsOV0",
+    "title": "Metamorphic testing of learned AC optimal power flow surrogates reveals representation dependence",
+    "keywords": [
+      "metamorphic testing",
+      "equivariance",
+      "optimal power flow",
+      "graph neural networks",
+      "power grids"
+    ],
+    "tldr": "A metamorphic audit of learned AC-OPF surrogates using 13 problem-preserving transforms shows all 17 tested architectures depend on arbitrary input encodings, traces failures, and shows the relations help as data augmentation.",
+    "abstract": "Changing bus order or an angle reference leaves the AC optimal power flow (AC-OPF) problem unchanged, but can change a learned surrogate's prediction. We test this dependence with thirteen metamorphic relations, each specifying when a transformation is valid and how to compare its outputs. Our screen covers 17 configurations: two released trained checkpoints and 15 random-weight architecture or mechanism controls. Every configuration fails at least six relations, including at tolerances ten times tighter or looser. For $\\texttt{GridSFM-Open v1.1}$, source inspection and intermediate-tensor tests point to an indexing bug and three preprocessing choices; a repaired checkpoint remains untested. In a separate case500 experiment, augmentation reduces transformed-input error in three of four models and median discrepancy and constraint-violation P95 in all four. Most of the large Laplacian-model accuracy gain comes from a GPU/CPU eigensolver mismatch. Some relations worsen, and every evaluated prediction remains AC infeasible. Evaluating multiple encodings exposes failures that accuracy and feasibility scores on one encoding can miss. We recommend reporting representation consistency alongside accuracy, feasibility, and cost. These results establish neither deployment readiness nor universal invariance.",
+    "presentation": "Poster"
+  },
+  {
+    "forum_id": "Lg3usd91xg",
+    "title": "PowerFORM: A General-Purpose Foundation Model for Power Systems",
+    "keywords": [
+      "Foundation model",
+      "optimal power flow",
+      "power system"
+    ],
+    "tldr": "We propose a power-system foundation model that enables transfer across operational functions.",
+    "abstract": "Power systems pose multiple operational tasks over the same system state. Existing grid foundation models focus on topology generalization, typically for optimal power flow (OPF), and handle other functions by simply adding decision variables at the output. We propose PowerFORM, a general-purpose grid foundation model in which each decision variable enters where it appears in the physics, preserving their interactions across intermediate representations. PowerFORM supports both topology and cross-task transfer. It matches state-of-the-art grid-foundation-model backbones under the same data and training budget, and demonstrates cross-task transfer to transmission network reconfiguration from an OPF-pretrained model.",
+    "presentation": "Poster"
+  },
+  {
+    "forum_id": "cfaJs31JC1",
+    "title": "Reconciling European Electricity Data with Diffusion Priors Learned from Observations Alone",
+    "keywords": [
+      "Data reconciliation",
+      "diffusion models",
+      "empirical Bayes",
+      "expectation-maximization",
+      "Bayesian inference",
+      "uncertainty quantification",
+      "energy markets"
+    ],
+    "abstract": "The ENTSO-E Transparency Platform publishes generation, load, and cross-border power flows for European bidding zones. The values carry undocumented errors and violate energy conservation, and data reconciliation consists in correcting them to satisfy that balance. In this work, we formulate data reconciliation as Bayesian inference. Classical methods implicitly take a uniform prior, which we replace with a diffusion model estimated from the observations alone by empirical-Bayes expectation-maximization. The resulting posterior is sampled with a guided process whose projection step makes every sample satisfy the balance exactly. On synthetic systems of six to thirty-five bidding zones, built from ENTSO-E resource-adequacy data, the diffusion prior gives the most accurate reconciliation, increasingly so as the system grows. Its credible intervals are calibrated or conservative, and it remains the most accurate under a misspecified noise covariance. Finally, when entire zones go unreported, the classical methods fail while the learned prior fills in the missing zones from cross-zone structure.",
+    "presentation": "Poster"
+  },
+  {
+    "forum_id": "BvPqnRjLWp",
+    "title": "Sensor-Aware Joint Data Fusion and State Estimation under Sparse Multi-rate Distribution Grid Sensing",
+    "keywords": [
+      "Neural Graph ordinary differential equations",
+      "heterogeneous time-series",
+      "graph representation learning",
+      "sensor-aware learning",
+      "missing-data robustness",
+      "power-grid state estimation."
+    ],
+    "abstract": "Distribution-system state estimation is a growing necessity for the modern power grid as the addition of local storage and generation add system complexity that an operator or aggregator is not able to directly monitor. Classical methods work well when all system elements are time-synchronized and at least partly observable, but multi-rate monitoring of sparse heterogeneous sensors typically relies on machine learning approaches. It is a common practice in the literature to structure this task as a two-stage pipeline, first fusing data from disparate sensors and then feeding the fused pseudo-measurements to a separately trained state estimator. \nWe propose a heterogeneous latent graph ODE in which measurement functions and sampling processes are typed and localized on specific buses, paired with a graph-transformer state estimator solving DSSE specifically for multi-rate heterogeneous sensor placements, and demonstrate its effectiveness across multiple IEEE standard topologies as observability degrades.",
+    "presentation": "Poster"
+  },
+  {
+    "forum_id": "4jSINpLK3W",
+    "title": "Spatio-Temporal GraphSAGE Framework for Generalizable Power Grid Representations",
+    "keywords": [
+      "spatio-temporal graph learning",
+      "graph neural networks",
+      "power grid representation",
+      "multi-task learning",
+      "energy forecasting"
+    ],
+    "abstract": "To address the need for generalizable representation in foundational grid models, we propose a heterogeneous GraphSAGE framework that learns tokens for grid elements representation by combining temporal behaviour and physical attributes with network context obtained through edge message passing. The model is jointly trained with multiple objectives to encourage general-purpose representations, and is evaluated on multi-horizon forecasting and state estimation. Across two ACTIVSg grids, the model achieves in most cases performance comparable to task specific baselines while supporting zero-shot transfer to an unseen grid. The results suggest that the learned representations can be applied across tasks and topologies, but their quality on unseen grids needs further evidence.",
+    "presentation": "Poster"
+  },
+  {
+    "forum_id": "aN2V73xz78",
+    "title": "Structured Equilibrium Learning for OPF Imitation",
+    "keywords": [
+      "OPF Imitation; Volt/Var Control; Stability Guarantees"
+    ],
+    "abstract": "We study structured equilibrium learning for optimal power flow (OPF) imitation: an offline OPF solver supplies supervision for learning a voltage-to-reactive-power map describing approximated OPF operating points, while distributed energy resources (DERs) update their reactive power setpoints based on accessible voltage measurements to steer the power network toward one of them. We show that the collectively monotonic structure of the voltage-to-reactive-power maps is the key enabler for ensuring the stability and robustness of the closed-loop system. This motivates us to construct neural network-based surrogates with collectively monotonic structure for these maps in the learning task and implement them for reliable closed-loop deployment. We evaluate the proposed method under different communication scenarios through a case study on the UCSD 49-bus power network with AC power flow simulations, unseen and perturbed load/generation profiles, and up to 1\\% voltage measurement noise. The combined evidence suggests that low supervised prediction error alone may be insufficient for closed-loop deployment and that structural constraints help to shape desirable closed-loop behavior.",
+    "presentation": "Poster"
+  },
+  {
+    "forum_id": "yxFQkmYFNh",
+    "title": "Structured Representation Learning for Behavior Cloning: How can we learn to safely control a nuclear power plant?",
+    "keywords": [
+      "Behavior cloning",
+      "Structured representation learning",
+      "Nuclear power plant control",
+      "Power grid management",
+      "Safety-critical control",
+      "Nonlinear model predictive control",
+      "Constraint feasibility",
+      "Interpretability"
+    ],
+    "tldr": "A timescale-structured embedding improves feasibility and interpretability of a behavior-cloned NMPC policy for nuclear reactor load-following, and using it to warmstart the optimizer recovers full constraint satisfaction with reduced compute time.",
+    "abstract": "Learned models for industrial control are usually judged by aggregate accuracy, but accuracy\nat the component level does not guarantee safety once it is embedded in the system it is\nmeant to serve. \nWe study this gap on a behavior-cloning task: imitating an expert Nonlinear Model\nPredictive Control (NMPC) policy for load-following of a Pressurized Water Reactor (PWR), an \nindustrial system with tight safety constraints. \nWe propose a structured architecture encoding variables from each timescale into separate latent spaces, \nreflecting the physical decomposition of the system, before training a controller to imitate the expert on the product latent space.\nOn long-horizon rollouts, separated embeddings improve both accuracy and feasibility compared with shared-embedding baseline.\nSensitivity analysis further shows that our model yields interpretable\nrepresentations aligned with the system's physics. \nHowever, standalone deployment still leaves several percent of trajectories infeasible regardless of the architecture.\nUsing our method to warmstart the NMPC optimizer rather than acting standalone, we recover full feasibility and near-optimal cost while still cutting\ncomputation time by $\\sim$15\\% relative to the expert controller, and even more for abrupt operating changes.",
+    "presentation": "Poster"
+  },
+  {
+    "forum_id": "0aVZGQmUDT",
+    "title": "The Cost of Coverage: Conformalising Native Forecast Uncertainty for GB Wind Power",
+    "keywords": [
+      "Machine learning",
+      "Uncertainty quantification (UQ)",
+      "Conformal prediction",
+      "Deep learning",
+      "Wind forecasting",
+      "Power grid operations"
+    ],
+    "tldr": "Conformal calibration repairs the average coverage of native wind-power bands almost for free but hides high-wind failures, which calibrating within forecast wind regimes largely fixes - except when the weather forecast gets the regime wrong!",
+    "abstract": "Uncertainty bands on wind forecasts help inform reserve sizing and commitments, but often fail to deliver their stated coverage. We apply conformal prediction to native bands to see what it adds and what it costs, comparing six forecasters, from ARIMA to a tabular foundation model, at two wind farms in Great Britain (GB) under operational conditions. We show that calibration repairs empirical marginal coverage with little or no Winkler Score penalty, but this apparent success conceals under-coverage in high winds. Calibrating by forecast wind regime turns marginal coverage into regime-level coverage, cutting day-ahead out-of-band volume in high winds by over 40% relative to pooled calibration while narrowing bands overall.",
+    "presentation": "Poster"
+  },
+  {
+    "forum_id": "dslNx95Rnz",
+    "title": "Towards a Generalization Benchmark for Graph Neural Network Power-Flow Models: An Out-of-Distribution Evaluation for Transmission Grids",
+    "keywords": [
+      "Graph Neural Networks",
+      "Power Flow",
+      "Out-of-Distribution Generalization",
+      "Transmission Grids",
+      "Benchmarking",
+      "Physical Feasibility",
+      "Power Systems"
+    ],
+    "tldr": "This paper proposes a multi-step protocol with a structural \"shift ladder\" and physics checking, applying the g-score metric to ground robust out-of-distribution benchmarking for Graph Neural Network power-flow models.",
+    "abstract": "Graph neural networks (GNNs) are increasingly used as fast approximations of AC power flow. They are usually trained and tested within a single grid, so it is unclear what their reported performance tells us about a grid they have not seen. We propose a protocol for a generalization benchmark and exercise it with six GNN architectures on four transmission grids. The protocol climbs a ladder of structural change. It starts from a fixed topology, adds random line outages on the same grid, and then moves to an unseen grid and to a grid held out of a three-grid training mix. Two findings shape the protocol. First, the ordering of the architectures survives line outages on the same grid (Kendall $\\tau=0.54$, permutation $p=0.007$) but not a change of grid ($\\tau=0.09$ and $-0.01$). A leaderboard from one grid therefore does not tell which model to pick for another. Second, a low label error does not mean a physically feasible state. In distribution every architecture beats DC power flow on label error, yet the predicted states leave an AC power mismatch of 32 to 324\\% of served load, against 35\\% for DC. On an unseen grid the models raise false overload alarms on 63 to 79\\% of secure branches and miss 15 to 26\\% of the real overloads. These findings do not rank architectures. They specify what a generalization benchmark could include, and we release the protocol, code, data, and results as a first step towards a benchmark.",
+    "presentation": "Poster"
+  },
+  {
+    "forum_id": "Ws7ca5aWUX",
+    "title": "UNION: Topology-Conditioned AC-OPF under Structural Grid Shifts",
+    "keywords": [
+      "AC optimal power flow",
+      "topology-conditioned learning",
+      "structural grid shifts",
+      "differentiable implicit layers",
+      "feasibility restoration."
+    ],
+    "tldr": "UNION combines topology-conditioned control, differentiable AC physics, and deterministic restoration to deliver accurate, feasible AC-OPF solutions across seven grids under normal, N-1, and time-varying conditions.",
+    "abstract": "Learned AC optimal power flow (AC-OPF) is commonly evaluated on load\nperturbations of a fixed network, leaving reliability under structural grid\nshifts unclear. We present UNION, a graph-to-control-to-physics framework\nthat shares an encoder across systems, predicts bounded generator controls,\nsolves the active-topology nonlinear AC equations through a sparse\ndifferentiable implicit layer, and applies deterministic restoration to\nresidual inequality violations. One model is jointly trained on seven\nheterogeneous systems, including a proprietary 4,492-bus transmission grid, and evaluated on 14,000 held-out normal-operation instances, unseen $N-1$ line and generator outages, and\n116 hourly snapshots with changing topology and generator availability.\nUNION achieves a 1.23% delivered objective gap and 99.56% strict\ninstance feasibility in normal operation; across zero-shot contingencies,\nthese metrics range from 0.24--1.74% and 70.07--100%, while temporal\nfine-tuning yields 100% coverage, a 2.51% gap, and 82.8% feasibility.\nFailures reflect limited voltage control, redispatch leverage, and\nreference-generator balancing, motivating joint reporting of full-AC\nfeasibility, coverage, and failure stage.",
+    "presentation": "Poster"
+  }
+]

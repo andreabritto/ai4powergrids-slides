@@ -1,0 +1,261 @@
+{
+  "_about": "Hand-coded for the 31 accepted AI4PowerGrids 2026 papers, first from the abstracts and then CHECKED AGAINST THE FULL TEXT of each PDF. 'area' is ONE primary problem area per paper (no changes after the full-text check). 'introduces_benchmark' is true when the paper presents a new benchmark / benchmark protocol as an explicit contribution; 'benchmark_role' is 'primary' when it is the main artifact, 'contribution' when it is one of several stated contributions (found only in the full text: itO7SS3Y5n, 0aVZGQmUDT). 'evaluation_artifact' marks papers whose main artifact is an evaluation environment or audit rather than a benchmark (Jz5OCukVUI, n3XXTcsOV0). 'releases_new_data' is true when the checklist states release (or planned release) of newly built benchmark data / generated datasets. 'secondary_area', 'data_source' and 'area_alt' come from a blind full-text read of every PDF by a second reader (tools/import_fullread.py); 'area_alt' is set only where that reader chose a different primary area (borderline papers, shown as a count range on the slide). These are judgment calls: edit this file and re-run tools/build_workshop_data.py to change any number on the slides.",
+  "areas": {
+    "A": "Power flow, OPF & dispatch",
+    "B": "Distribution grids & DERs",
+    "C": "Markets, forecasting & data",
+    "D": "Grid foundation models",
+    "E": "Security, dynamics & risk"
+  },
+  "area_examples": {
+    "A": "AC-OPF and power-flow surrogates · unit commitment · bulk dispatch",
+    "B": "Low-voltage voltage calculation · state estimation · feeder restoration",
+    "C": "Price and wind forecasting · electricity markets · data reconciliation",
+    "D": "General-purpose grid models · transferable grid representations",
+    "E": "Attack interdiction · lightning and climate risk · safe plant control"
+  },
+  "papers": {
+    "X1s5liXmdi": {
+      "area": "A",
+      "introduces_benchmark": true,
+      "benchmark_role": "primary",
+      "short": "Benchmark of CPU, GPU and ML power-flow solvers (14 to 70,000 buses)",
+      "note": "benchmark of CPU/GPU/ML power-flow solvers",
+      "secondary_area": null,
+      "data_source": "synthetic / simulated"
+    },
+    "MlSQ7ZNHOL": {
+      "area": "B",
+      "introduces_benchmark": true,
+      "benchmark_role": "primary",
+      "releases_new_data": true,
+      "short": "FLARE: LLM agents for feeder restoration",
+      "note": "FLARE: feeder-restoration benchmark for LLM agents",
+      "secondary_area": "E",
+      "data_source": "both"
+    },
+    "ENjN72fQWM": {
+      "area": "A",
+      "introduces_benchmark": false,
+      "note": "adaptive line margins for AC-OPF",
+      "secondary_area": "E",
+      "data_source": "synthetic / simulated"
+    },
+    "vI2EDf8wqw": {
+      "area": "A",
+      "introduces_benchmark": false,
+      "note": "OOD generalization of neural AC power flow (systematic evaluation)",
+      "secondary_area": null,
+      "data_source": "synthetic / simulated"
+    },
+    "Jz5OCukVUI": {
+      "area": "B",
+      "introduces_benchmark": false,
+      "evaluation_artifact": true,
+      "note": "AutoB2G co-simulation environment (grid-side evaluation metrics)",
+      "secondary_area": null,
+      "data_source": "synthetic / simulated"
+    },
+    "wTbQ6AU3K2": {
+      "area": "C",
+      "introduces_benchmark": true,
+      "benchmark_role": "primary",
+      "releases_new_data": true,
+      "short": "LLM bidding agents in electricity markets",
+      "note": "benchmark for LLM bidding agents",
+      "secondary_area": "E",
+      "data_source": "synthetic / simulated"
+    },
+    "1YrqsmcvV9": {
+      "area": "C",
+      "introduces_benchmark": true,
+      "benchmark_role": "primary",
+      "releases_new_data": true,
+      "short": "SpikeBench-PJM: electricity price spikes",
+      "note": "SpikeBench-PJM price-forecasting benchmark",
+      "secondary_area": "D",
+      "data_source": "real"
+    },
+    "3MfnXreTJZ": {
+      "area": "C",
+      "introduces_benchmark": false,
+      "note": "data-center market participation via RL",
+      "secondary_area": "B",
+      "data_source": "both"
+    },
+    "d1ct5ODpbF": {
+      "area": "C",
+      "introduces_benchmark": false,
+      "note": "causal models for markets and congestion",
+      "secondary_area": "A",
+      "data_source": "real"
+    },
+    "KyygiwswG2": {
+      "area": "B",
+      "introduces_benchmark": false,
+      "note": "model-free OPF in LV networks",
+      "secondary_area": "A",
+      "data_source": "synthetic / simulated"
+    },
+    "4WsNqMTkkb": {
+      "area": "E",
+      "introduces_benchmark": false,
+      "note": "physics-informed DeepONet for dynamic security",
+      "secondary_area": "A",
+      "data_source": "synthetic / simulated"
+    },
+    "itO7SS3Y5n": {
+      "area": "C",
+      "introduces_benchmark": true,
+      "benchmark_role": "contribution",
+      "short": "Five-market price-forecasting benchmark (US ISOs)",
+      "note": "cross-market meta-learning; lists a five-market benchmark as contribution (i)",
+      "secondary_area": "D",
+      "data_source": "real"
+    },
+    "ZEJlvALCeO": {
+      "area": "B",
+      "introduces_benchmark": true,
+      "benchmark_role": "primary",
+      "releases_new_data": true,
+      "short": "DERBench: LLMs on DER operations",
+      "note": "DERBench: LLM benchmark for DER operations",
+      "secondary_area": "D",
+      "data_source": "both"
+    },
+    "oeByqJX0Ft": {
+      "area": "B",
+      "introduces_benchmark": false,
+      "note": "decentralized model-free voltage calculation",
+      "secondary_area": null,
+      "data_source": "synthetic / simulated"
+    },
+    "iVNMmf8YGr": {
+      "area": "C",
+      "introduces_benchmark": false,
+      "note": "surrogate-accelerated Shapley allocation (costs/emissions)",
+      "secondary_area": "C",
+      "data_source": "both",
+      "area_alt": "A"
+    },
+    "1dzlOIrfbd": {
+      "area": "E",
+      "introduces_benchmark": false,
+      "note": "diffusion attack generator for interdiction",
+      "secondary_area": "A",
+      "data_source": "synthetic / simulated"
+    },
+    "0xZpfoLgG2": {
+      "area": "B",
+      "introduces_benchmark": false,
+      "note": "extrapolating to unseen PV levels, LV voltages",
+      "secondary_area": null,
+      "data_source": "both"
+    },
+    "xU6zTtvE5d": {
+      "area": "A",
+      "introduces_benchmark": false,
+      "note": "feasibility-aware unit commitment",
+      "secondary_area": null,
+      "data_source": "synthetic / simulated"
+    },
+    "Ykdh7tOEeV": {
+      "area": "A",
+      "introduces_benchmark": false,
+      "note": "matrix-inversion-free AC power flow solver",
+      "secondary_area": null,
+      "data_source": "synthetic / simulated"
+    },
+    "DplkHxuelO": {
+      "area": "E",
+      "introduces_benchmark": false,
+      "note": "lightning hazard under climate scenarios",
+      "secondary_area": "C",
+      "data_source": "both"
+    },
+    "KM73JIAxMg": {
+      "area": "A",
+      "introduces_benchmark": false,
+      "note": "learning-enhanced column generation for bulk dispatch",
+      "secondary_area": "C",
+      "data_source": "real"
+    },
+    "n3XXTcsOV0": {
+      "area": "A",
+      "introduces_benchmark": false,
+      "evaluation_artifact": true,
+      "note": "metamorphic testing of AC-OPF surrogates (audit / failure modes)",
+      "secondary_area": "E",
+      "data_source": "synthetic / simulated"
+    },
+    "Lg3usd91xg": {
+      "area": "D",
+      "introduces_benchmark": false,
+      "note": "PowerFORM grid foundation model",
+      "secondary_area": "A",
+      "data_source": "synthetic / simulated"
+    },
+    "cfaJs31JC1": {
+      "area": "C",
+      "introduces_benchmark": false,
+      "note": "data reconciliation of ENTSO-E data",
+      "secondary_area": null,
+      "data_source": "synthetic / simulated"
+    },
+    "BvPqnRjLWp": {
+      "area": "B",
+      "introduces_benchmark": false,
+      "note": "distribution-system state estimation",
+      "secondary_area": null,
+      "data_source": "synthetic / simulated"
+    },
+    "4jSINpLK3W": {
+      "area": "D",
+      "introduces_benchmark": false,
+      "note": "spatio-temporal grid representations (foundation-model oriented)",
+      "secondary_area": "C",
+      "data_source": "synthetic / simulated"
+    },
+    "aN2V73xz78": {
+      "area": "A",
+      "introduces_benchmark": false,
+      "note": "OPF imitation with monotone Volt/Var maps",
+      "secondary_area": "E",
+      "data_source": "both",
+      "area_alt": "B"
+    },
+    "yxFQkmYFNh": {
+      "area": "E",
+      "introduces_benchmark": false,
+      "note": "safe behavior cloning for nuclear plant control",
+      "secondary_area": "A",
+      "data_source": "synthetic / simulated"
+    },
+    "0aVZGQmUDT": {
+      "area": "C",
+      "introduces_benchmark": true,
+      "benchmark_role": "contribution",
+      "short": "Open wind-forecasting benchmark (two GB farms)",
+      "note": "conformal wind forecasts; lists an open operational benchmark as contribution (ii)",
+      "secondary_area": null,
+      "data_source": "real"
+    },
+    "dslNx95Rnz": {
+      "area": "A",
+      "introduces_benchmark": true,
+      "benchmark_role": "primary",
+      "releases_new_data": true,
+      "short": "Generalization benchmark for GNN power-flow models",
+      "note": "generalization benchmark protocol for GNN power-flow models",
+      "secondary_area": "E",
+      "data_source": "synthetic / simulated"
+    },
+    "Ws7ca5aWUX": {
+      "area": "A",
+      "introduces_benchmark": false,
+      "note": "topology-conditioned AC-OPF under structural shifts",
+      "secondary_area": "E",
+      "data_source": "both"
+    }
+  }
+}
