@@ -23,14 +23,16 @@ It works offline except for the Inter web font, which falls back to a system fon
 
 | Jump to | Slides | When |
 | --- | --- | --- |
-| `#welcome` | Welcome | before 08:30 |
-| `#opening` | Opening remarks (7 slides) | 08:30 |
-| `#break-1` | Break & poster setup | 10:00 |
-| `#posters-1` | Poster session 1 | 11:15 |
+| `#welcome` | Welcome | before 08:15 |
+| `#opening` | Opening remarks (7 slides), Andrea Britto Mattos Lima | 08:15 |
+| `#break-1` | Coffee break & poster setup | 09:00 |
+| `#posters-1` | Poster session 1 | 10:45 |
 | `#lunch` | Informal network lunch, with the menu | 12:00 |
-| `#panel` | Panel | 13:00 |
+| `#panel` | Panel, moderated by Christopher Yeh | 13:00 |
 | `#posters-2` | Coffee & poster session 2 | 15:00 |
-| `#closing` | Closing remarks (5 slides) | 16:45 |
+| `#closing` | Closing remarks (5 slides), Rabab Haider | 16:30 |
+
+The workshop ends at 16:45. Poster session 1 ends at 11:30, followed by Hendrik Hamann's talk until lunch at 12:00.
 
 During talks the projector shows the speaker's laptop. The break slides show a "back at" time and the next two sessions; their text is plain HTML in `index.html`.
 
