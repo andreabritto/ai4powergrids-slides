@@ -20,7 +20,7 @@
     "1dzlOIrfbd": {"codes": "N Y Y Y Y", "note": "severity assessed with DC only; AC left to future work"},
     "0xZpfoLgG2": {"codes": "Y P Y P P", "note": "unseen PV levels; authors answer 'not addressed' (out-of-range vs OOD); code not released"},
     "xU6zTtvE5d": {"codes": "P N Y Y P", "note": "violation stats but DC/PTDF only; states OOD not satisfied; implementation not released"},
-    "Ykdh7tOEeV": {"codes": "M M M M M", "note": "no domain checklist found on any of the 10 pages"},
+    "Ykdh7tOEeV": {"codes": "Y N Y Y Y", "note": "checklist is in the submitted PDF only (not the camera-ready); authors answered N/A for OOD because the solver is non-learned, but the paper trains models with only load varied and states no topology or generation shift was tested, so coded N"},
     "DplkHxuelO": {"codes": "NA Y Y P Y", "note": "spatial block CV, distance-to-train analysis; no temporal OOD"},
     "KM73JIAxMg": {"codes": "NA Y Y Y Y", "note": "chronological hold-out; no topology change"},
     "n3XXTcsOV0": {"codes": "Y Y Y N Y", "note": "states system-level effect not measured"},

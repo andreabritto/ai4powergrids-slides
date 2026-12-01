@@ -91,7 +91,7 @@ How to read the comparison:
 Full-text checks and the checklist slide:
 - All 31 PDFs were read end to end by a second, blind reader (per-paper JSON in `../ai4powergrids-papers/fullread`, outside this repo). Against the abstract-based labels it agreed on all 31 benchmark flags and on 29 of 31 primary areas; the two disagreements (a Volt/Var DER-control paper framed as OPF imitation, and an OPF-based Shapley allocation paper) are kept as borderline (the builder exposes them as a count range in `workshop-data.js`; slide 5 shows my labels). `python tools/import_fullread.py` merges its secondary area, data source (simulated / mixed / real) and borderline flags into `workshop-labels.json`.
 - The 31 PDFs were read (kept outside this repo) to validate the abstract-based labels; two benchmark papers had been undercounted from abstracts alone.
-- `tools/data/checklist-coding.json` holds hand-coded answers (Y / P / N / NA / M) to the five domain-checklist items of the call for papers. They are the authors' self-reports; one paper has no checklist.
+- `tools/data/checklist-coding.json` holds hand-coded answers (Y / P / N / NA / M) to the five domain-checklist items of the call for papers. They are the authors' self-reports. All 31 papers include a checklist (FP-QF only in its submitted PDF, not the camera-ready), so no paper is coded M now.
 - `python tools/check_checklist_evidence.py` is a consistency screen: for feasibility, OOD and failure-mode items, a "yes" must be backed by matching evidence in the paper body (the checklist section itself is excluded). Code/data release promises cannot be screened.
 
 ## QR codes
