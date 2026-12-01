@@ -24,9 +24,11 @@
       data-pan                     : seconds per slow pan sweep across the banner (default 180, 0 = fixed view at data-focus-x)
   - Add class="fragment" to any element to reveal it on the next key press.
   - Slides are grouped in <div class="part"> blocks; slide numbers (e.g. 3 / 7) count within each part.
-  - The deck follows the day: welcome, opening, break, posters 1, lunch, panel, posters 2, closing.
+  - The deck follows the day: welcome, opening, break, posters 1, lunch, panel, posters 2.
     Break slides (class "slide--hold") have ids, so index.html#lunch jumps straight to one.
-  - Lines marked TODO are placeholders to fill in on the day.
+  - This repo is public and ends at posters 2. Closing remarks (incl. the Best Paper
+    Award, which must stay secret before the live reveal) are a separate private repo:
+    https://github.com/andreabritto/ai4powergrids-closing-remarks
 -->
 <main class="deck">
 
@@ -122,6 +124,10 @@
       <p class="eyebrow warm">Today's guiding question</p>
       <blockquote class="quote quote--closing">What would it take for AI models to enter a power grid control room?</blockquote>
     </div>
+    <figure class="qr qr--inline fragment">
+      <img src="assets/qr/primer.svg" alt="QR code: ai4powergrids.github.io/primer" />
+      <figcaption>New to power systems?<span>Scan for a plain-language primer on OPF, feasibility and the other terms you'll hear today &middot; ai4powergrids.github.io/primer</span></figcaption>
+    </figure>
     <div class="slide__num"></div>
   </section>
 
@@ -394,114 +400,6 @@
         </div>
       </div></div>
   </section>
-
-  <!-- =========================== CLOSING =========================== -->
-  <div class="part" data-part="closing">
-
-  <!-- Closing title -->
-  <section class="slide slide--hero" id="closing" data-focus-x="85" data-focus-y="35">
-    <div class="hero-bg"></div>
-    <div class="hero-shade"></div>
-    <div class="hero-badge"><img src="assets/favicon.svg" alt="" />AI4PowerGrids</div>
-    <div class="hero-content">
-      <div class="pill">Closing Remarks</div>
-      <h1>Thank you for a<br />great day</h1>
-      <p class="subtitle">AI Foundations for Power Grids · NeurIPS 2026</p>
-      <div class="hero-presenter">
-        <img src="assets/people/rabab.jpg" alt="" />
-        <span>Presented by Rabab Haider</span>
-      </div>
-    </div>
-  </section>
-
-  <!-- What did we learn? -->
-  <!-- Takeaways below are grounded in 8 full accepted papers the organizer shared directly: Smith & Morstyn
-       (adaptive topology-aware line margins); Subrahmanyam & Choudhary's FLARE; Sanghi/Bhagavathula/
-       Carbonero/Donti (OOD neural AC power flow); Donnot et al.'s RTE benchmark; a GNN power-flow
-       generalization benchmark (paper 88); a physics-informed voltage/PV extrapolation paper (89); a
-       spatio-temporal GraphSAGE multi-task paper (90); and a model-free OPF voltage-tracking paper (102).
-       Plus abstract-level research across all 31 accepted papers (OpenReview PDFs themselves aren't reachable
-       - Cloudflare blocks automated access). Worth revisiting/adapting after the keynotes and panel happen. -->
-  <section class="slide">
-    <div class="slide__brand"><span><img src="assets/favicon.svg" alt="" /><strong>AI4PowerGrids</strong> · NeurIPS 2026</span><span>Closing remarks</span></div>
-    <h2>What did we learn today?</h2>
-    <ol class="questions questions--answers">
-      <li class="fragment"><span class="muted">Gaps between ML research and real-world grid needs</span><br />Good on average isn't safe in the control room: several papers meet nearly every constraint yet still take an infeasible or unsafe action.</li>
-      <li class="fragment"><span class="muted">Missing benchmarks, datasets and evaluation practices</span><br />18 of our 31 papers train on simulated data only, and results don't always travel: rankings flip on new grids, and speed-ups depend on the baseline.</li>
-      <li class="fragment"><span class="muted">How the ML and power systems communities can collaborate</span><br />The results that hold up pair ML with grid engineering: physics, solvers, repair steps, AC checks. Operators hold what ML can't simulate (real data, failure criteria, verifiers).</li>
-    </ol>
-    <div class="slide__num"></div>
-  </section>
-
-  <!-- Best paper -->
-  <!-- This is a program-committee decision, not something inferred from the papers. A few standouts,
-       purely as food for thought (the first five below are from full PDFs the organizer shared directly;
-       the last is abstract-level only):
-       - "Benchmarking CPU, GPU, and ML Power-Flow Solvers from 14 to 70,000 Buses" (Donnot, Tazi,
-         Boguslawski, Henka - RTE France) - rigorous benchmark overturning a common "ML is faster" claim
-         (CPU solver speed alone varies ~1000x); releases a new GPU solver (gpusim2grid).
-       - "FLARE" (Subrahmanyam & Choudhary) - new physics-grounded benchmark for LLM agents on feeder
-         restoration: every model has zero median regret but a striking 96.4%-of-guard-rejected-actions
-         were physically unsafe at the tail (P95).
-       - "Learning Adaptive Topology-Aware Line Margins for AC-OPF" (Smith & Morstyn, Oxford) - learned
-         margins keep AC-OPF in the loop and still cut cost 7.5% while improving feasibility 1.9pp over a
-         fixed conservative margin.
-       - "Toward OOD Generalization in Neural AC Power Flow" (Sanghi, Bhagavathula, Carbonero, Donti - MIT) -
-         systematic study showing worst-case bus mismatch can be 45x the mean; branch-value perturbation
-         improves zero-shot transfer by up to 54.6%.
-       - Paper 88, "Generalization Benchmark for GNN Power-Flow" - a 4-rung "shift ladder" testing 6 GNN
-         architectures across 4 transmission grids; shows within-grid leaderboards don't predict unseen-grid
-         performance (rank correlation 0.54 -> ~0.09) and that low label error can hide 32-324% unbalanced
-         load - a strong evaluation-methodology candidate.
-       - "Metamorphic testing of learned AC-OPF evaluation reveals representation dependence" (Peng & Nair) -
-         shows even released checkpoints break basic invariances; abstract-level only, not independently verified.
-
-       Also read in full but not singled out above: paper 89 (physics-informed voltage extrapolation for
-       unseen PV penetration - PINNs catch a real limit breach that a plain NN misses) and paper 90
-       (spatio-temporal GraphSAGE multi-task model, 3-6x cheaper to train than task-specific transformers)
-       and paper 102 (CVE-OPF - concurrently estimating transformer secondary voltage eliminates optimization
-       infeasibility entirely vs a fixed-voltage baseline). -->
-  <section class="slide">
-    <div class="slide__brand"><span><img src="assets/favicon.svg" alt="" /><strong>AI4PowerGrids</strong> · NeurIPS 2026</span><span>Award</span></div>
-    <h2>Best Paper Award</h2>
-    <p class="lead">And the award goes to…</p>
-    <div class="award fragment">
-      <p class="eyebrow warm">Best Paper · AI4PowerGrids 2026</p>
-      <p class="award__title">TODO: Paper title</p>
-      <p class="award__authors">TODO: Authors</p>
-    </div>
-    <div class="slide__num"></div>
-  </section>
-
-  <!-- Acknowledgments -->
-  <section class="slide">
-    <div class="slide__brand"><span><img src="assets/favicon.svg" alt="" /><strong>AI4PowerGrids</strong> · NeurIPS 2026</span><span>Closing remarks</span></div>
-    <h2>Thank you</h2>
-    <div class="thanks">
-      <div class="card"><h3>Authors &amp; attendees</h3><p><span data-wd="community.valid_submissions">98</span> submissions – thank you for being part of this workshop</p></div>
-      <div class="card"><h3>Program committee &amp; reviewers</h3><p><span data-wd="community.reviewers">39</span> reviewers and <span data-wd="community.reviews">198</span> careful reviews</p></div>
-      <div class="card"><h3>Invited speakers &amp; panelists</h3><p>8 invited talks and a panel discussion</p></div>
-      <div class="card"><h3>Sponsors &amp; supporters</h3><p><strong>Microsoft Research</strong>, for sponsoring today's network lunch</p></div>
-    </div>
-    <div class="slide__num"></div>
-  </section>
-
-  <!-- Thank you / stay in touch -->
-  <section class="slide slide--hero" data-focus-x="50" data-focus-y="40" data-intensity="1.2">
-    <div class="hero-bg"></div>
-    <div class="hero-shade"></div>
-    <div class="hero-badge"><img src="assets/favicon.svg" alt="" />AI4PowerGrids</div>
-    <div class="hero-content">
-      <h1>Thank you!</h1>
-      <p class="subtitle">Let's keep building AI the grid can trust.</p>
-      <div class="hero-meta">
-        <span>ai4powergrids.github.io</span>
-        <span>ai4powergrids@gmail.com</span>
-      </div>
-    </div>
-    <figure class="qr qr--hero"><img src="assets/qr/website.svg" alt="QR code: ai4powergrids.github.io" /><figcaption>ai4powergrids.github.io</figcaption></figure>
-  </section>
-  </div>
 
   <!-- Live Sydney clock, shown only on break/holding slides (see body.on-hold in deck.css) -->
   <div class="hold-clock"><span class="hold-clock__dot"></span><span class="hold-clock__value">--:--</span><span class="hold-clock__zone">Sydney</span></div>

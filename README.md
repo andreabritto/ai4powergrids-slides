@@ -30,11 +30,16 @@ It works offline except for the Inter web font, which falls back to a system fon
 | `#lunch` | Informal network lunch, with the menu | 12:00 |
 | `#panel` | Panel, moderated by Christopher Yeh | 13:00 |
 | `#posters-2` | Coffee & poster session 2 | 15:00 |
-| `#closing` | Closing remarks (5 slides), Rabab Haider | 16:30 |
 
 The workshop ends at 16:45. Poster session 1 ends at 11:30, followed by Hendrik Hamann's talk until lunch at 12:00.
 
 During talks the projector shows the speaker's laptop. The break slides show a "back at" time and the next two sessions; their text is plain HTML in `index.html`.
+
+Closing remarks (16:30, Rabab Haider) are a separate deck in a **private** repo,
+[`ai4powergrids-closing-remarks`](https://github.com/andreabritto/ai4powergrids-closing-remarks),
+because it contains the Best Paper Award slide, which must stay secret until the
+live reveal. This repo is public (needed for GitHub Pages) and intentionally stops
+after poster session 2.
 
 ## Edit
 
@@ -91,7 +96,7 @@ Full-text checks and the checklist slide:
 
 ## QR codes
 
-`assets/qr/website.svg` and `assets/qr/openreview.svg` are static files, so they work offline.
+`assets/qr/website.svg`, `assets/qr/openreview.svg` and `assets/qr/primer.svg` are static files, so they work offline.
 To change a link, regenerate the file (`pip install segno`):
 
 ```

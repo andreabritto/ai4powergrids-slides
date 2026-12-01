@@ -657,6 +657,9 @@ blockquote.quote--closing { margin: 64px 0 0; font-size: 46px; }
 .qr--hero { position: absolute; right: 140px; bottom: 110px; }
 .qr--hero img { width: 230px; height: 230px; }
 .qr--hero figcaption { font-weight: 400; color: var(--text-muted); }
+.qr--inline { display: flex; align-items: center; gap: 24px; text-align: left; margin-top: 30px; }
+.qr--inline img { width: 110px; height: 110px; margin: 0; }
+.qr--inline figcaption { margin-top: 0; }
 
 .thanks { display: grid; grid-template-columns: 1fr 1fr; gap: 36px; }
 .thanks .card { padding: 40px 46px; }
