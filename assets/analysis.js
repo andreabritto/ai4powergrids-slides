@@ -60,7 +60,7 @@
   if (pctEl) {
     const pe = D.main_power_energy;
     pctEl.innerHTML = `${pe.pct}<span>%</span>`;
-    $('wc-pct-label').innerHTML = `of all <strong>${fmt(D.meta.n_main)}</strong> NeurIPS 2026 papers in Sydney are primarily about power &amp; energy systems: just <strong>${fmt(pe.count)}</strong>, about <strong>1 in ${fmt(pe.one_in)}</strong>.`;
+    $('wc-pct-label').innerHTML = `of all <strong>${fmt(D.domains.n_reviewed)}</strong> NeurIPS 2026 papers in Sydney are primarily about power &amp; energy systems: just <strong>${fmt(pe.count)}</strong>, about <strong>1 in ${fmt(Math.round(D.domains.n_reviewed / pe.count / 100) * 100)}</strong>.`;
   }
 
   // Same metric for other application domains. Bars share one 0-3% scale (not 0-100%),
@@ -77,8 +77,7 @@
         <div class="dom-row__pct">${r.pct.toFixed(r.pct < 1 ? 2 : 1)}%</div>
         <div class="dom-row__x">${r.key === 'power' ? '' : Math.round(r.count / base) + '\u00D7'}</div>
       </div>`).join('');
-    const wb = dm.with_borderline;
-    $('wc-domains-note').innerHTML = `Share of all ${fmt(dm.n_reviewed)} Sydney papers where the field is the main motivation <em>and</em> the main evaluation setting. Same rule and same keyword-then-read-each-paper process for every field; borderline cases excluded (counting them: power ${wb.power}%, environment ${wb.environment}%, transport ${wb.transport}%, healthcare ${wb.health}%).`;
+    $('wc-domains-note').innerHTML = `Share of papers where the field is the main motivation <em>and</em> the main evaluation setting.`;
   }
 
   // ---- Slide: how our papers differ from the main conference ----------

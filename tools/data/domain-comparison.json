@@ -1,5 +1,6 @@
 {
  "_about": "Hand-reviewed application-domain papers among the 6,005 NeurIPS 2026 Sydney papers. Candidates came from keyword nets (title hit, or at least 2 abstract mentions) plus a looser recall test; every candidate was read (title and abstract) against one shared rubric: core = the domain is the main motivation AND the main evaluation setting; borderline = adjacent or one of several settings (e.g. drug discovery, pure neuroscience, abstract vehicle routing, generic remote sensing, AI energy use). Transport core is tagged sub=ad (autonomous driving) or sub=other. Counts are probably slight undercounts: papers matching no keyword were never read.",
+ "n_papers_reviewed": 6005,
  "domains": {
   "health": {
    "core": [

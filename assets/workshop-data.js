@@ -498,7 +498,7 @@ window.WORKSHOP_DATA = {
       "environment": 0.9,
       "power": 0.23
     },
-    "n_reviewed": 5999
+    "n_reviewed": 6005
   },
   "main_power_energy": {
     "count": 5,

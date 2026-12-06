@@ -210,13 +210,15 @@ def main() -> None:
     p_pe_eval = float(p_pe_eval)
 
     # --- E) same metric for other application domains (hand-reviewed, see domain-comparison.json) ----
-    dom_file = json.loads((HERE / "data" / "domain-comparison.json").read_text(encoding="utf-8"))["domains"]
+    dom_json = json.loads((HERE / "data" / "domain-comparison.json").read_text(encoding="utf-8"))
+    dom_file = dom_json["domains"]
+    n_rev = dom_json["n_papers_reviewed"]  # the Sydney paper count the review ran on (the live program has since shifted slightly)
     ids_main = {str(p.id) for p in main_papers}
     for dom_name, dom_lists in dom_file.items():
         missing = [x["id"] for k in ("core", "borderline") for x in dom_lists[k] if x["id"] not in ids_main]
         assert not missing, f"{dom_name}: ids not among the {SITE} papers: {missing[:3]}"
     assert len(dom_file["power"]["core"]) == len(pe), "power core list must match the main_power_energy count"
-    pct_of_main = lambda k: round(100 * k / n_main, 2)
+    pct_of_main = lambda k: round(100 * k / n_rev, 2)
     tr_core = dom_file["transport"]["core"]
     n_ad = sum(1 for x in tr_core if x.get("sub") == "ad")
     domain_rows = [
@@ -229,9 +231,9 @@ def main() -> None:
     domains = {
         "rows": [{"label": lab, "key": key, "count": c, "pct": pct_of_main(c)} for lab, key, c in domain_rows],
         "with_borderline": {k: pct_of_main(len(v["core"]) + len(v["borderline"])) for k, v in dom_file.items()},
-        "n_reviewed": n_main,
+        "n_reviewed": n_rev,
     }
-    print("domain comparison (core % of {}): ".format(n_main) + ", ".join(f"{r['label']}={r['count']} ({r['pct']}%)" for r in domains["rows"]))
+    print("domain comparison (core % of {}): ".format(n_rev) + ", ".join(f"{r['label']}={r['count']} ({r['pct']}%)" for r in domains["rows"]))
 
     community = json.loads((HERE / "data" / "community-stats.json").read_text(encoding="utf-8"))
     assert community["accepted"]["unique_authors"] and n_ws == 31, "community stats were pulled for 31 accepted papers"
