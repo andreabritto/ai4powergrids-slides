@@ -63,6 +63,24 @@
     $('wc-pct-label').innerHTML = `of all <strong>${fmt(D.meta.n_main)}</strong> NeurIPS 2026 papers in Sydney are primarily about power &amp; energy systems: just <strong>${fmt(pe.count)}</strong>, about <strong>1 in ${fmt(pe.one_in)}</strong>.`;
   }
 
+  // Same metric for other application domains. Bars share one 0-3% scale (not 0-100%),
+  // otherwise the power bar would be invisible, which is the point but also unreadable.
+  const domEl = $('wc-domains');
+  if (domEl) {
+    const dm = D.domains;
+    const scale = Math.ceil(Math.max(...dm.rows.map((r) => r.pct)));
+    const base = dm.rows.find((r) => r.key === 'power').count;
+    domEl.innerHTML = dm.rows.map((r) => `
+      <div class="dom-row${r.key === 'power' ? ' dom-row--power' : ''}">
+        <div class="dom-row__label">${esc(r.label)}</div>
+        <div class="cmp-bar cmp-bar--ws"><i style="width:${Math.max(1.2, 100 * r.pct / scale)}%"></i></div>
+        <div class="dom-row__pct">${r.pct.toFixed(r.pct < 1 ? 2 : 1)}%</div>
+        <div class="dom-row__x">${r.key === 'power' ? '' : Math.round(r.count / base) + '\u00D7'}</div>
+      </div>`).join('');
+    const wb = dm.with_borderline;
+    $('wc-domains-note').innerHTML = `Share of all ${fmt(dm.n_reviewed)} Sydney papers where the field is the main motivation <em>and</em> the main evaluation setting. Same rule and same keyword-then-read-each-paper process for every field; borderline cases excluded (counting them: power ${wb.power}%, environment ${wb.environment}%, transport ${wb.transport}%, healthcare ${wb.health}%).`;
+  }
+
   // ---- Slide: how our papers differ from the main conference ----------
   // Themes bar chart, reusing the same ws%-vs-main% bars as the rest of the deck
   // so there's one normalization rule everywhere, not a separate "Nx" stat.

@@ -209,6 +209,30 @@ def main() -> None:
     _, p_pe_eval = fisher_exact([[n_pe_eval, len(pe) - n_pe_eval], [n_eval_track - n_pe_eval, n_main - len(pe) - (n_eval_track - n_pe_eval)]])
     p_pe_eval = float(p_pe_eval)
 
+    # --- E) same metric for other application domains (hand-reviewed, see domain-comparison.json) ----
+    dom_file = json.loads((HERE / "data" / "domain-comparison.json").read_text(encoding="utf-8"))["domains"]
+    ids_main = {str(p.id) for p in main_papers}
+    for dom_name, dom_lists in dom_file.items():
+        missing = [x["id"] for k in ("core", "borderline") for x in dom_lists[k] if x["id"] not in ids_main]
+        assert not missing, f"{dom_name}: ids not among the {SITE} papers: {missing[:3]}"
+    assert len(dom_file["power"]["core"]) == len(pe), "power core list must match the main_power_energy count"
+    pct_of_main = lambda k: round(100 * k / n_main, 2)
+    tr_core = dom_file["transport"]["core"]
+    n_ad = sum(1 for x in tr_core if x.get("sub") == "ad")
+    domain_rows = [
+        ("Power & energy", "power", len(dom_file["power"]["core"])),
+        ("Environment & conservation", "environment", len(dom_file["environment"]["core"])),
+        ("Transport (other than driving)", "transport_other", len(tr_core) - n_ad),
+        ("Autonomous driving", "transport_ad", n_ad),
+        ("Healthcare & medicine", "health", len(dom_file["health"]["core"])),
+    ]
+    domains = {
+        "rows": [{"label": lab, "key": key, "count": c, "pct": pct_of_main(c)} for lab, key, c in domain_rows],
+        "with_borderline": {k: pct_of_main(len(v["core"]) + len(v["borderline"])) for k, v in dom_file.items()},
+        "n_reviewed": n_main,
+    }
+    print("domain comparison (core % of {}): ".format(n_main) + ", ".join(f"{r['label']}={r['count']} ({r['pct']}%)" for r in domains["rows"]))
+
     community = json.loads((HERE / "data" / "community-stats.json").read_text(encoding="utf-8"))
     assert community["accepted"]["unique_authors"] and n_ws == 31, "community stats were pulled for 31 accepted papers"
     n_valid = community["valid_submissions"]
@@ -235,6 +259,7 @@ def main() -> None:
                        "new_data_all_in_benchmarks": all(v["introduces_benchmark"] for v in labels["papers"].values() if v.get("releases_new_data")),
                        "titles": [labels["papers"][w["forum_id"]]["short"] for w in bench], "keyword_rows": keyword_hits},
         "checklist": checklist,
+        "domains": domains,
         "main_power_energy": {"count": len(pe), "pct": round(100 * len(pe) / n_main, 2),
                               "one_in": int(round(n_main / len(pe), -2)), "in_eval_track": n_pe_eval,
                               "eval_track_names": [p.title.split(":")[0].replace("The ", "") for p in pe if p.track == "Evaluations_and_Datasets_Track"],

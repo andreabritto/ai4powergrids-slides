@@ -1,0 +1,1761 @@
+{
+ "_about": "Hand-reviewed application-domain papers among the 6,005 NeurIPS 2026 Sydney papers. Candidates came from keyword nets (title hit, or at least 2 abstract mentions) plus a looser recall test; every candidate was read (title and abstract) against one shared rubric: core = the domain is the main motivation AND the main evaluation setting; borderline = adjacent or one of several settings (e.g. drug discovery, pure neuroscience, abstract vehicle routing, generic remote sensing, AI energy use). Transport core is tagged sub=ad (autonomous driving) or sub=other. Counts are probably slight undercounts: papers matching no keyword were never read.",
+ "domains": {
+  "health": {
+   "core": [
+    {
+     "id": "139391",
+     "title": "MedHorizon: Towards Long-context Medical Video Understanding in the Wild"
+    },
+    {
+     "id": "153534",
+     "title": "Beyond Stabilization: Dual-EMA Teachers for Global–Local Semantic Learning in Semi-Supervised Medical Image Segmentation"
+    },
+    {
+     "id": "153559",
+     "title": "Revitalizing Medical Time Series with Vision-Informed Retrieval: A Vision-Language Perspective"
+    },
+    {
+     "id": "149519",
+     "title": "Hypnos: Learning Generalisable Representations of Sleep Physiology via Next-Token Prediction"
+    },
+    {
+     "id": "153643",
+     "title": "UltraVoxelGS: Voxel-First Feed-Forward Gaussian Splatting for 3D Ultrasound Reconstruction"
+    },
+    {
+     "id": "148943",
+     "title": "Beyond ViT Tokens: Masked-Diffusion Pretrained Convolutional Pathology Foundation Model for Cell-Level Dense Prediction"
+    },
+    {
+     "id": "149130",
+     "title": "PULSE: Probabilistic Uncertainty-Aware Longitudinal Simulation for EHR Trajectories"
+    },
+    {
+     "id": "149192",
+     "title": "Concept-Aware Wasserstein Routing with Vision-Language Guidance for Few-Shot WSI Classification"
+    },
+    {
+     "id": "150019",
+     "title": "GRAPE: Graph-Augmented Prototype Explanations for Interactive Medical Image Diagnosis"
+    },
+    {
+     "id": "150217",
+     "title": "SliceWorld: A Predictive and Controllable World-State Model for CT Report Generation"
+    },
+    {
+     "id": "151383",
+     "title": "Discrete Neural Interlingua for Ontology-Agnostic EHR Modeling"
+    },
+    {
+     "id": "152146",
+     "title": "FinAl: Fine-grained Alignment for Detail-Preserving Medical Vision-Language Pretraining"
+    },
+    {
+     "id": "154306",
+     "title": "DARE: Dual-Level Adversarial Learning with Domain-Aware Regularization for Whole Slide Image Classification"
+    },
+    {
+     "id": "154461",
+     "title": "TrajLift: Lifting Memory Recall Trajectories with Latency-Modulated Heat Diffusion"
+    },
+    {
+     "id": "153478",
+     "title": "Region-Normalized DPO for Medical Image Segmentation"
+    },
+    {
+     "id": "154596",
+     "title": "Dynamic Representation Modeling for Federated Medical Image Domain Generalization"
+    },
+    {
+     "id": "154360",
+     "title": "ProbMedTOD: A Bayesian Network Guided Task-Oriented Dialogue System for Patient History Taking"
+    },
+    {
+     "id": "154516",
+     "title": "ViCoR: Estimating Visual Necessity via Counterfactual Residuals for Multimodal Medical Data Selection"
+    },
+    {
+     "id": "154851",
+     "title": "Risk Horizons: Structured Hypothesis Spaces for Longitudinal Clinical Prediction"
+    },
+    {
+     "id": "155491",
+     "title": "VCR: Learning Valid Contextual Representation for Incomplete Wearable Signals"
+    },
+    {
+     "id": "155983",
+     "title": "Cylindrical Geodesic Flow Matching for Quasiperiodic Physiological Signal Transformation"
+    },
+    {
+     "id": "155079",
+     "title": "Rethinking CT Synthesis through Semantics-Structure Alignment"
+    },
+    {
+     "id": "155085",
+     "title": "CoE-Agent: Co-Evolving Patient-Doctor Agents via Interactive Policy Graph Optimization for Clinical Decision Making"
+    },
+    {
+     "id": "138971",
+     "title": "ER-Reason: A Benchmark Dataset for LLM Clinical Reasoning in the Emergency Room"
+    },
+    {
+     "id": "139021",
+     "title": "Towards Error-Free EHRs: Reasoning-Intensive Consistency Verification Between Clinical Notes and Structured Tables in Electronic Health Records"
+    },
+    {
+     "id": "139506",
+     "title": "MedOpenClaw and MedFlowBench: Auditing Medical Agents in Full-Study Workflows"
+    },
+    {
+     "id": "139548",
+     "title": "MedEvoEval: Evaluating Continual Evolution of Doctor Agents through Simulated Clinical Episodes"
+    },
+    {
+     "id": "139551",
+     "title": "EHRNote-ChatQA: A Benchmark for Evidence-Grounded Multi-Turn Clinical Question Answering over Longitudinal Discharge Summaries"
+    },
+    {
+     "id": "139621",
+     "title": "BenchRep-T: A Systematic Evaluation of T-Cell Repertoire-Based Disease Diagnostics"
+    },
+    {
+     "id": "139818",
+     "title": "MosaicMRI: A Diverse Dataset and Benchmark for Raw Musculoskeletal MRI"
+    },
+    {
+     "id": "148625",
+     "title": "CLEF: EEG Foundation Models for Learning Clinical Semantics"
+    },
+    {
+     "id": "149788",
+     "title": "MedCache: Training-Free Spatially Aware Caching for Accelerated Medical Video Generation"
+    },
+    {
+     "id": "150016",
+     "title": "One Loss to Rule Them All: Marked Time-to-Event for Structured EHR Foundation Models"
+    },
+    {
+     "id": "151677",
+     "title": "DiffRisk: Diffusion Representation Learning with Informative Missingness for Health Risk Prediction"
+    },
+    {
+     "id": "155448",
+     "title": "Subject-Relative Micro-Motion and Sleep Dynamics for Near-Infrared Video Sleep Staging"
+    },
+    {
+     "id": "152822",
+     "title": "Rare Disease Diagnosis Agent with Decoupled Workflows and Knowledge-Driven Self-Evaluation"
+    },
+    {
+     "id": "139719",
+     "title": "SafeDrug: A Benchmark Dataset for Safety-Critical Pharmacological Reasoning in LLMs"
+    },
+    {
+     "id": "154029",
+     "title": "Look Before You Leap: Self-Evolving Clinical Reasoning with Psychometric Preference Optimization for Radiology Report Generation"
+    },
+    {
+     "id": "154092",
+     "title": "Source-Causal Control of Historical Context in Longitudinal Radiology Report Generation"
+    },
+    {
+     "id": "138984",
+     "title": "RealICU: Do LLM Agents Understand Long-Context ICU Data? A Benchmark Beyond Behavior Imitation"
+    },
+    {
+     "id": "155715",
+     "title": "SurgReasoner: Surgical Reasoning Segmentation with Dynamic Difficulty-Aware Reinforcement Learning"
+    },
+    {
+     "id": "155381",
+     "title": "Neural Signals Generate Clinical Notes in the Wild"
+    },
+    {
+     "id": "139320",
+     "title": "RAM-H1200: A Unified Evaluation and Dataset on Hand Radiographs for Rheumatoid Arthritis"
+    },
+    {
+     "id": "139679",
+     "title": "CardioLens: Revealing the Clinical Reality Gap of MLLMs via Multi-Sequence Cardiac MRI Evaluations"
+    },
+    {
+     "id": "138906",
+     "title": "ECG Dataset with Multi-Expert Annotations and Delineations"
+    },
+    {
+     "id": "139172",
+     "title": "PathView-Bench: Can Multimodal Large Language Models Achieve Fine-grained Multiscale Understanding of Pathology Images?"
+    },
+    {
+     "id": "148619",
+     "title": "Prototype-Aligned Multi-View Graph Learning for EHR Prediction"
+    },
+    {
+     "id": "148713",
+     "title": "Uncertainty Estimation for Pretrained Medical Image Registration Models via Transformation Equivariance"
+    },
+    {
+     "id": "139561",
+     "title": "MedMisBench: Measuring Epistemic Resilience of LLMs Under Misleading Medical Context"
+    },
+    {
+     "id": "139374",
+     "title": "NeuroAtlas: Benchmarking Foundation Models for Clinical EEG and Brain-Computer Interfaces"
+    },
+    {
+     "id": "152826",
+     "title": "DoAtlas-1: A Causal Compilation Paradigm for Clinical AI"
+    },
+    {
+     "id": "139728",
+     "title": "CT-Lesion: A Multi-Region CT Dataset for Co-existing Lesion Segmentation and Detection"
+    },
+    {
+     "id": "156129",
+     "title": "Incentivizing Medical Vision Capabilities from Large-Scale Multimodal Pre-training"
+    },
+    {
+     "id": "139188",
+     "title": "A Stratified Multi-Rater Evaluation of LLM-Based Virtual Standardized Patients with a Deployed Data-Generation Platform"
+    },
+    {
+     "id": "139030",
+     "title": "JMed48k: A Multi-Profession Japanese Medical Licensing Benchmark for Vision-Language Model Evaluation"
+    },
+    {
+     "id": "139493",
+     "title": "When Medical VLMs Stop Understanding: MedTEC-Bench for Probing Semantic Specificity"
+    },
+    {
+     "id": "138929",
+     "title": "Reporting Practice Matters: The Impact of Reference Choice on Chest X-ray Report Evaluation"
+    },
+    {
+     "id": "140081",
+     "title": "Mental Health AI Must Move Beyond Diagnostic Prediction and Chat-Based Support: Toward Perspective-Aware, Multisensory Co-Experience"
+    },
+    {
+     "id": "139612",
+     "title": "EchoXFlow: A Beamspace Echocardiography Dataset for Cardiac Motion, Flow, and Function"
+    },
+    {
+     "id": "155064",
+     "title": "BAPM: Boundary-Aware Prompt Mining for Training-Free Few-Shot Medical Image Segmentation"
+    },
+    {
+     "id": "139994",
+     "title": "Medical AI Must Be an AI Colleague, Not an Oracle"
+    },
+    {
+     "id": "139369",
+     "title": "OpenMHC: Accelerating the Science of Wearable Foundation Models"
+    },
+    {
+     "id": "153952",
+     "title": "Cite What You Explore: Budget-Aware LLM Reasoning over Medical KGs with Verifiable Evidence"
+    },
+    {
+     "id": "150407",
+     "title": "Manifold-Guided Stereo-Monocular Refinement for Endoscopic Stereo Disparity Estimation"
+    },
+    {
+     "id": "139147",
+     "title": "Evaluating Synthetic ECG Pretraining: When Can Patient-Free Simulators Substitute for Real ECG Data?"
+    },
+    {
+     "id": "150392",
+     "title": "PPG2ECG: Physiology-Guided Latent Rectified Flow for Electro-Hemodynamic PPG-to-ECG Generation"
+    },
+    {
+     "id": "150095",
+     "title": "Extending Pretrained 10-Second ECG Foundation Models to Longer Horizons"
+    },
+    {
+     "id": "149980",
+     "title": "Semantic-Level Invariant Representation Learning for Cross-Hospital Clinical EEG Modeling"
+    },
+    {
+     "id": "153442",
+     "title": "Fourier Contour Learning for Efficient and Traceable Cardiac MRI Quantification"
+    },
+    {
+     "id": "139689",
+     "title": "NPCBench: A Clinical Apprenticeship Benchmark for Guideline-Constrained Care-Pathway Reasoning in Nasopharyngeal Carcinoma"
+    },
+    {
+     "id": "139434",
+     "title": "Medmarks: A Comprehensive Open-Source LLM Benchmark Suite for Medical Tasks"
+    },
+    {
+     "id": "154182",
+     "title": "NNCoxKL: Risk-Set Distillation from Probability-Free Prognostic Teachers for Deep Cox Models"
+    },
+    {
+     "id": "139145",
+     "title": "MedMemoryBench: Benchmarking Agent Memory in Personalized Healthcare"
+    },
+    {
+     "id": "149120",
+     "title": "Incentivizing Agentic Retrieval for Disease-Centric Clinical Case Search via Trajectory Memory"
+    },
+    {
+     "id": "152446",
+     "title": "SynTeX-FL: Cross-Modal Text Transfer in Federated Learning for Medical Visual Question Answering"
+    },
+    {
+     "id": "149904",
+     "title": "Knowledge Transfer Scaling Laws for 3D Medical Imaging"
+    },
+    {
+     "id": "149070",
+     "title": "Remote Photoplethysmography Based on a Skin Reflection Exponential Model"
+    },
+    {
+     "id": "150444",
+     "title": "Experience Makes Skillful: Enabling Generalizable Medical Agent Reasoning via Self-Evolving Skill Memory"
+    },
+    {
+     "id": "151758",
+     "title": "Dynamic Context Modeling for Longitudinal Mental Health Monitoring under Distribution Shift"
+    },
+    {
+     "id": "148462",
+     "title": "Medical LLMs as Medical World Models:  Unified Policy-Dynamics Learning with Test-Time Search"
+    },
+    {
+     "id": "150557",
+     "title": "MedPsy: State‑of‑the‑Art Small Medical Language Models for Efficient Edge Deployment"
+    },
+    {
+     "id": "149438",
+     "title": "Diagnosing and Repairing Visual Collapse in Compact Medical Multimodal LLMs"
+    },
+    {
+     "id": "155130",
+     "title": "StainNFT: Curriculum-Gated Multi-Reward Post-Training for Pathology-Faithful Virtual Staining"
+    },
+    {
+     "id": "150272",
+     "title": "Selective Answering for Medical VQA via Parallel Independent Claim Verification"
+    },
+    {
+     "id": "152857",
+     "title": "Less Evidence, Better Answering: Gain-Aware Minimal Evidence Subset Selection for Medical QA"
+    },
+    {
+     "id": "149545",
+     "title": "ClinStab: Stability-Oriented Learning for Medical Time Series via Dual-Stream Alignment"
+    },
+    {
+     "id": "151020",
+     "title": "RxDiff: Discrete Diffusion for Medication Recommendation with Inference-Time Safety Control"
+    },
+    {
+     "id": "150548",
+     "title": "Why Invariance is Not Enough for Biomedical Domain Generalization and How to Fix It"
+    },
+    {
+     "id": "148730",
+     "title": "Aegis: Generative Gradient Masking for Privacy-Preserving Medical Federated Learning"
+    },
+    {
+     "id": "149608",
+     "title": "CODA: Cohort- and Drift-aware Foundation Model for Multimodal Clinical Reasoning"
+    },
+    {
+     "id": "149637",
+     "title": "PsyHospital: A Virtual Environment for Evaluating Psychiatric Clinical Encounters"
+    },
+    {
+     "id": "139097",
+     "title": "MedHEB: Benchmarking Medical Embeddings Across Heterogeneous Clinical Evidence"
+    },
+    {
+     "id": "138982",
+     "title": "Different Models, Shared Failures: Auditing Frozen-Encoder Pools for Medical Segmentation"
+    },
+    {
+     "id": "139550",
+     "title": "DDx-TRACE: A Benchmark for Medical Diagnostic Trajectories in VLMs"
+    },
+    {
+     "id": "139763",
+     "title": "ReuScope: Auditing Data Reuse and Evaluation Sensitivity in Capsule Vision 2024"
+    },
+    {
+     "id": "151924",
+     "title": "Fractal-G: Topology-Aware Heterogeneous Graphs for Medical Image Segmentation"
+    },
+    {
+     "id": "148185",
+     "title": "Learning When to Collaborate: Selective Multi-Agent Medical Reasoning via Uncertainty-Aware Routing"
+    },
+    {
+     "id": "154224",
+     "title": "PathNavigate: A Training-Free Pathology Agent with Surprise-Guided Scan and Shared Slide Memory for Whole-Slide VQA"
+    },
+    {
+     "id": "139078",
+     "title": "How to Train a Surgeon? Benchmarking Generalist Agents in Surgical Scene Understanding"
+    },
+    {
+     "id": "148421",
+     "title": "SOAR: Semantic Organ-Aware Pretraining for 3D CT Image Understanding"
+    },
+    {
+     "id": "151673",
+     "title": "Information Bottleneck-Guided Adaptive Hypergraph Transformer for Brain Disease Diagnosis"
+    },
+    {
+     "id": "152953",
+     "title": "MoBayes: A Modular Bayesian Framework for Separating Reasoning from Language in Conversational Clinical Decision Support"
+    },
+    {
+     "id": "139595",
+     "title": "ECG-Reasoning-Benchmark: A Benchmark for Evaluating Clinical Reasoning Capabilities in ECG Interpretation"
+    },
+    {
+     "id": "149751",
+     "title": "Beyond Sparse Captions: Aligning Slide-Level Text and Patch-Level Vision in Pathology"
+    },
+    {
+     "id": "149960",
+     "title": "CRAFT: Causal Responsibility and Failure Tracing in Medical Vision Language Models"
+    },
+    {
+     "id": "138975",
+     "title": "MedKIT: Evaluating Knowledge Integration and Generalization in Large Language Models"
+    },
+    {
+     "id": "139773",
+     "title": "REAL-MED: Benchmarking LLM Agents on Real-World Medical Tasks"
+    },
+    {
+     "id": "153804",
+     "title": "Does Cross-Panel Pretraining Transfer Under Marker Heterogeneity? A Large-Scale Empirical Study in Clinical Flow Cytometry"
+    },
+    {
+     "id": "150152",
+     "title": "From Articulated Kinematics to Routed Visual Control for Action-Conditioned Surgical Video Generation"
+    },
+    {
+     "id": "150235",
+     "title": "MedVIGOR: Visual Evidence Internalization for Observation-Driven Reasoning in Medical VLMs"
+    },
+    {
+     "id": "155872",
+     "title": "SheafStain: Sheaf-Theoretic Schr\\\"odinger Bridge for Spatially and Biologically Coherent Virtual Staining"
+    },
+    {
+     "id": "150797",
+     "title": "HandXFM: Semantic-Structural Distillation for Hand Radiograph Foundation Models"
+    },
+    {
+     "id": "150377",
+     "title": "Hyperbolic Concept Embedding Models for Interpretable Medical Image Diagnosis"
+    },
+    {
+     "id": "152136",
+     "title": "MedVTok: A General-Purpose Medical Visual Tokenizer"
+    },
+    {
+     "id": "150121",
+     "title": "Teach-to-Reason: Competition-Guided Reasoning with a Self-Improving Teacher"
+    },
+    {
+     "id": "150709",
+     "title": "Bridging the Modality Bottleneck in Pathology MIL through Molecularly Guided Feature Adaptation"
+    },
+    {
+     "id": "151511",
+     "title": "EasyLens: A Training-Free Plug-and-Play Subtle-Lesion Representation Amplifier for Medical Vision-Language Models"
+    },
+    {
+     "id": "151353",
+     "title": "Communication-Efficient Federated Learning of Latent Patient Representations from Multi-Institutional EHRs"
+    },
+    {
+     "id": "149764",
+     "title": "Modeling Whole-Slide Images as Dynamic Tumor Microenvironment Fields"
+    },
+    {
+     "id": "150249",
+     "title": "AdaPCLA: Curriculum Prior Internalization For Long-Tailed Longitudinal EHR Generation"
+    },
+    {
+     "id": "151545",
+     "title": "What, Where, and Boundary: Hierarchical Cognitive Decomposition for Echocardiography Video Segmentation"
+    },
+    {
+     "id": "151594",
+     "title": "WASP: Weakly Aligned Spatiotemporal Pairs for Fetal Brain MRI–Ultrasound Learning"
+    },
+    {
+     "id": "151752",
+     "title": "SurgHorizon: Long-Horizon Surgical World Modeling with Plausible Instrument-Tissue Dynamics"
+    },
+    {
+     "id": "154081",
+     "title": "GLINT: Sparsely Gated Vision-Language Alignment for Fine-Grained Radiology Representations"
+    },
+    {
+     "id": "149562",
+     "title": "ProCARE: Real-World Study Automation via Profile-Grounded Evidence Contracts"
+    },
+    {
+     "id": "152115",
+     "title": "WsiSSM: A Weakly Supervised Subset-Matching Framework for Unified Classification and Segmentation of Histopathology Whole Slide Images"
+    },
+    {
+     "id": "154881",
+     "title": "Anatomy-Preserving Unpaired Medical Image Translation via Shared Latent Anchoring"
+    },
+    {
+     "id": "152201",
+     "title": "Multimodal LLMs Outperform Pathology Foundation Models in Cross-Domain Histological Similarity"
+    },
+    {
+     "id": "152404",
+     "title": "Survival Transformers for Longitudinal Data Analysis: Application to Atrial Fibrillation Risk from ECG"
+    },
+    {
+     "id": "152030",
+     "title": "ResFusion: Medical Image Fusion Driven by Implicit-Forward Diffusion and Time-aware Joint Optimization"
+    },
+    {
+     "id": "138889",
+     "title": "EndoSCOP-V: A Multi-Turn Video Understanding Evaluation Framework for Multimodal Models in Endoscopy Reporting and Clinical Reasoning"
+    },
+    {
+     "id": "153097",
+     "title": "CasePlay: Self-Play Reinforcement Learning from Case Reports for Medical Reasoning"
+    },
+    {
+     "id": "152588",
+     "title": "MedIGen: Towards Reliable Medical Illustration Generation via Interleaved Introspective Reasoning"
+    },
+    {
+     "id": "138950",
+     "title": "MindGuard: Guardrail Classifiers for Multi-Turn Mental Health Support"
+    },
+    {
+     "id": "152656",
+     "title": "Echo-SAM: Zero-Shot Learning of Unseen Structures via Medical Knowledge Graph Grounding"
+    },
+    {
+     "id": "152391",
+     "title": "Biomedical Acquisition-induced Style Shifts as Mixture Shifts: Style-aware Mixture-of-Experts Multimodal Prompt Learning"
+    },
+    {
+     "id": "152695",
+     "title": "CycleSpectra: Cyclic Motion Spectra for Phase-Queryable 4D Cardiac Reconstruction"
+    },
+    {
+     "id": "153376",
+     "title": "Structure and Semantic-Guided Closed-Loop Medical Image Anomaly Detection via Multi-Agent Collaboration"
+    },
+    {
+     "id": "152927",
+     "title": "Deceptive Grounding: Entity Attribution Failure in Clinical Retrieval-Augmented Generation"
+    },
+    {
+     "id": "139077",
+     "title": "Can AI Agents Synthesize Scientific Conclusions in Health?"
+    },
+    {
+     "id": "153012",
+     "title": "Med-Agentic: Distilling Agentic Medical Reasoning with Internalized Meta-Capabilities"
+    },
+    {
+     "id": "151779",
+     "title": "3DABSeg: Adaptive 3D Ankle Bone Segmentation with Multiscale Feature Fusion Mixture-of-Experts"
+    },
+    {
+     "id": "153175",
+     "title": "Augmented Equivariant Mesh Networks for Anatomical Segmentation"
+    },
+    {
+     "id": "149480",
+     "title": "RadOmni: Advancing Foundation Model for Non-contrast CT with Omni Radiology Knowledge"
+    },
+    {
+     "id": "153453",
+     "title": "HyperNSDE: Personalized Neural SDEs for Joint Static-Longitudinal Clinical Data Generation"
+    },
+    {
+     "id": "152590",
+     "title": "EmoTrack: Clinical-Semantic Modeling for Text-Based Depression Severity Estimation"
+    },
+    {
+     "id": "150417",
+     "title": "Visual Reinforcement Fine-Tuning via Bootstrapped Medical Reasoning"
+    },
+    {
+     "id": "149584",
+     "title": "Glance Before You Tell: Anomaly-Guided 3D Radiology Report Generation with Heat-Conduction Slice Encoders"
+    },
+    {
+     "id": "152976",
+     "title": "Symb-xMIL: Symbolic Explanations for Multiple Instance Learning in Digital Pathology"
+    },
+    {
+     "id": "155923",
+     "title": "Do Language Models Share Your Doctor’s Priorities? Measuring Values from Clinical Decisions"
+    },
+    {
+     "id": "139102",
+     "title": "ClinMAS: A Knowledge-Grounded Multi-Agent Simulation Framework for Evaluating Clinical Reasoning in LLMs"
+    },
+    {
+     "id": "155842",
+     "title": "Anatomy-aware Spatio-Temporal Modeling for Echocardiography Segmentation"
+    },
+    {
+     "id": "149538",
+     "title": "STREAM: Stochastic Riemannian Flow Matching with Anisotropic Decoder for Digital Histopathology Image Generation"
+    },
+    {
+     "id": "151822",
+     "title": "FedSEM: Mitigating Cross-Client Evidence Drift in Federated Multiple Instance Learning"
+    },
+    {
+     "id": "150728",
+     "title": "FETTUCCINE: Fast and efficient brain-to-text decoding on mobile devices"
+    },
+    {
+     "id": "148803",
+     "title": "Brain2voice 2.0: High-performance voice synthesis brain-computer interface"
+    }
+   ],
+   "borderline": [
+    {
+     "id": "148190",
+     "title": "B[FM]$^2$: Brain Foundation Model via Flow Matching with SplitUNet"
+    },
+    {
+     "id": "148521",
+     "title": "Distribution-First Framework for Learning Risk-Sensitive Individualized Treatment Rules"
+    },
+    {
+     "id": "153733",
+     "title": "PepDDG: Peptide–Protein Binding ΔΔ𝐺 Prediction via Information Channel Decomposition"
+    },
+    {
+     "id": "153812",
+     "title": "Rest-Tuning: Data-Efficient Adaptation of EEG Foundation Models to Individuals via Resting-State Signals"
+    },
+    {
+     "id": "150561",
+     "title": "LFPformer: Geometry-Aware Self-Supervised Electrophysiology Representation Learning"
+    },
+    {
+     "id": "152276",
+     "title": "EEG-X: Toward Device-Agnostic and Noise-Robust Foundation Models for EEG"
+    },
+    {
+     "id": "152876",
+     "title": "SENSE: Semantic Neural Speech Synthesis from Brain Dynamics via Spatial Graph Encoding"
+    },
+    {
+     "id": "154463",
+     "title": "Neural‑Visual Decoding via Cognitive‑guided Adaptive Blurring and Information‑Constrained Alignment"
+    },
+    {
+     "id": "154426",
+     "title": "CORAL: Learning Amyloid Fibril Ligand Docking with Cooperative Binding Rewards"
+    },
+    {
+     "id": "154953",
+     "title": "Pathway-Aligned Regulator Tokens for Interpretable Spatial Gene Expression Prediction from Histologyatial Transcriptomics Prediction from Histology"
+    },
+    {
+     "id": "152038",
+     "title": "Learning Survival Models with Right-Censored Reporting Delays"
+    },
+    {
+     "id": "155233",
+     "title": "BRIDGE: Brain-Vision Representation Integration through Depth and Granularity Encoding"
+    },
+    {
+     "id": "149256",
+     "title": "MindAlign: Bridging EEG, Vision, and Language for Zero-Shot Visual Decoding"
+    },
+    {
+     "id": "149502",
+     "title": "MENDR: Manifold-Embedded Neural Data Representations for Channel-Agnostic EEG Foundation Modeling"
+    },
+    {
+     "id": "150770",
+     "title": "What do EEG Foundation Models Capture from Human Brain Signals?"
+    },
+    {
+     "id": "139164",
+     "title": "EEG Benchmarking Needs a Task Specification Layer: NeuroDoc for Rulebook-Guided, Executable Benchmark Construction"
+    },
+    {
+     "id": "156107",
+     "title": "Multiscale Microenvironment Vector Space Projection for Uncovering Diverse Pathological Biomarker"
+    },
+    {
+     "id": "139264",
+     "title": "L-FAME: Longitudinal Focused Attention Meditation EEG Dataset and Benchmark"
+    },
+    {
+     "id": "139764",
+     "title": "LG-Bench: A Graph-Structured Evaluation Benchmark for Life Sciences"
+    },
+    {
+     "id": "152155",
+     "title": "Layout Before Pixels: Topology-Anchored Transcriptome-to-Histology Generation"
+    },
+    {
+     "id": "139798",
+     "title": "When Are Multimodal Predictions Biologically Supported? A Diagnostic Evaluation Framework"
+    },
+    {
+     "id": "139668",
+     "title": "Forecasting Microbial Dynamics: Evaluation Protocol and Prior-Spectrum Benchmark"
+    },
+    {
+     "id": "155505",
+     "title": "Brain-OF: An Omnifunctional Foundation Model for fMRI, EEG and MEG"
+    },
+    {
+     "id": "150617",
+     "title": "When Does Flow Matching Help Deterministic Multimodal Prediction: A Spatial Transcriptomics Study"
+    },
+    {
+     "id": "149661",
+     "title": "NeuroRVQ: Multi-Scale Biosignal Tokenization for Generative Foundation Models"
+    },
+    {
+     "id": "150605",
+     "title": "Adapting Vision Transformers to Organoid Imaging"
+    },
+    {
+     "id": "138952",
+     "title": "BioXArena: Benchmarking LLM Agents on Multi-Modal Biomedical Machine Learning Tasks"
+    },
+    {
+     "id": "139742",
+     "title": "VIPER: An Expert-Curated Benchmark for Vision-Language Models in Veterinary Pathology"
+    },
+    {
+     "id": "140017",
+     "title": "AI for Drug Discovery Models Often Do Not Learn as Expected and How to Diagnose These Failure Modes"
+    },
+    {
+     "id": "149582",
+     "title": "Aligning LLMs with Biomedical Knowledge using Balanced Fine-Tuning"
+    },
+    {
+     "id": "139330",
+     "title": "A Scientific Claim Stability Framework for Evaluating MRI Morphometry Pipelines"
+    },
+    {
+     "id": "154557",
+     "title": "CORTEG: Foundation Models Enable Cross-Modality Representation Transfer from Scalp to Intracranial Brain Recordings"
+    },
+    {
+     "id": "139785",
+     "title": "EmoPhone: A Multi-Wave Dataset for In-the-Wild Mobile and Wearable Affect Sensing"
+    },
+    {
+     "id": "151537",
+     "title": "Towards Scalable Context-Aware Single-Cell Spatial Transcriptomics Prediction from Histology Images"
+    },
+    {
+     "id": "149664",
+     "title": "MollFlow: Learning Spatially Resolved Inference from H&E Images with Mollified Flow Matching"
+    },
+    {
+     "id": "148573",
+     "title": "BrainPro: Process-conditioned Pretraining with Topographic Retrieval for Large EEG Models"
+    },
+    {
+     "id": "148216",
+     "title": "Probe Before You Edit: Probing-Guided Molecular Optimization for LLM Agents in Structure-Based Drug Design"
+    },
+    {
+     "id": "148611",
+     "title": "CCTimeBoost: Learning Time-Varying Relative Risk with Case-Control Boosted Trees"
+    },
+    {
+     "id": "155259",
+     "title": "SPERA: Spherical Prior EEG Foundation Model with Geometry- and Frequency-Aware Latent Prediction"
+    },
+    {
+     "id": "154713",
+     "title": "Darwin-7B: A Multi-Omic Foundation Model for the Human Gut Microbiome via Sparsified Quality-Aware Tokenization"
+    },
+    {
+     "id": "154809",
+     "title": "LEAF: Language-EEG Aligned Foundation Model for Brain-Computer Interfaces"
+    },
+    {
+     "id": "151889",
+     "title": "What Do EEG Representations Reveal? Multiview Neural Representations to Demystify the EEG-Visual Alignment"
+    },
+    {
+     "id": "139724",
+     "title": "Evaluating AI-based Scientific Knowledge Synthesis with Epidemiological Systematic Reviews"
+    },
+    {
+     "id": "150677",
+     "title": "Dynamic Regulatory Graph Learning for Histology-to-Spatial Transcriptomics"
+    },
+    {
+     "id": "150881",
+     "title": "HELICS: Biobank-scale Conditional Synthetic Genome Generation via Latent Flow Matching"
+    },
+    {
+     "id": "153434",
+     "title": "GOLD: Geometric Optimized Latent Diffusion for Structure-Aware RNA Inverse Folding"
+    },
+    {
+     "id": "149170",
+     "title": "Decide Before You Record: Heterogeneity-Guided Pre-Acquisition Stimulus Selection for Cross-Day Neuroprostheses"
+    },
+    {
+     "id": "151825",
+     "title": "Preserving DEG Rankings for Gene Discovery in Histology-Based Spatial Gene Expression Prediction"
+    },
+    {
+     "id": "152414",
+     "title": "Cortically-Resolved Recurrent Architecture for fMRI"
+    },
+    {
+     "id": "155991",
+     "title": "Long-Term Risks of Risk-Based Allocation"
+    },
+    {
+     "id": "150310",
+     "title": "Standing on the Shoulders of Giants: Rethinking EEG Foundation Model Pretraining via Multi-Teacher Distillation"
+    },
+    {
+     "id": "152648",
+     "title": "Contextualized Differential Expression with Latent Cell-State Inference"
+    },
+    {
+     "id": "153319",
+     "title": "Neuro-KE: Knowledge-Guided Interfaces for Semantically Grounded EEG Foundation Models"
+    },
+    {
+     "id": "150313",
+     "title": "CASL-VAE: Learning Structured Latent Variables from Unpaired Data for Semi-supervised Clustering and Paired Sample Generation"
+    },
+    {
+     "id": "149652",
+     "title": "EVA-RNA: When Transcriptomic Foundation Models Scale with Domain-Focused Pretraining for Drug Development in Immunology and Inflammation"
+    },
+    {
+     "id": "153906",
+     "title": "A Hierarchical Tokenization Framework for Voxel-Level fMRI Representation Learning"
+    },
+    {
+     "id": "155413",
+     "title": "BrainWorld: Modeling Whole-Brain Functional Dynamics through Predictive 4D fMRI Generation"
+    },
+    {
+     "id": "153546",
+     "title": "Fine-tuning speech models on slow fMRI improves prediction for fast ECoG"
+    },
+    {
+     "id": "152015",
+     "title": "FlatClip: Reusing Image Foundation Models for fMRI Representation Learning via Cortical Flatmaps"
+    },
+    {
+     "id": "155965",
+     "title": "Orthogonal Sparse Subgraph Alignment for Structure-Function Coupling in Brain Networks"
+    },
+    {
+     "id": "149712",
+     "title": "MIRAGE: Adaptive Multimodal Gating for Whole-Brain fMRI Encoding"
+    },
+    {
+     "id": "149330",
+     "title": "FAST-Brain: A Flow-Aligned Spatio-Temporal Surrogate Brain Model"
+    },
+    {
+     "id": "153903",
+     "title": "Brain Economy-Aligned Graph Transformer"
+    },
+    {
+     "id": "152400",
+     "title": "BASIL-DCM: Biophysical Amortized Scalable Inference for Latent Dynamic Causal Modeling"
+    },
+    {
+     "id": "152450",
+     "title": "ImmuVis: Hyperconvolutional Foundation Models for Imaging Mass Cytometry"
+    },
+    {
+     "id": "151727",
+     "title": "Querying Counterfactuals on Tissue Graphs with Supervised Disentanglement"
+    },
+    {
+     "id": "139363",
+     "title": "The DynaCell Evaluation Suite for Dynamic 3D Virtual Staining of Live Cells"
+    },
+    {
+     "id": "139218",
+     "title": "How Complete Should a Reference Be? A Benchmark Audit for Fluorescence Spot Detection"
+    },
+    {
+     "id": "139754",
+     "title": "PHOEBI: An Open-World Benchmark for Multi-Label Bacterial Identification in Phase-Contrast Microscopy"
+    },
+    {
+     "id": "149063",
+     "title": "Anchoring Physiological Invariance, Expanding Domain Plasticity: Prior-Stabilized Dynamic Adaptation for Continual rPPG Measurement"
+    },
+    {
+     "id": "150445",
+     "title": "HarmonICA: Quasi-Time-Invariant ICA for Motor Unit Decomposition during Dynamic Contractions"
+    },
+    {
+     "id": "150466",
+     "title": "Delay-Embedded Representations for Robust Saccade Classification in Noisy Oculographic Signals"
+    },
+    {
+     "id": "138899",
+     "title": "MyoChallenge 2025: Benchmark Design, Competition Results, and Lessons for Human Athletic Intelligence"
+    },
+    {
+     "id": "139681",
+     "title": "PULSE: A Synchronized Five-Modality Dataset for Sensorimotor Coordination in Long-Horizon Daily Activities"
+    },
+    {
+     "id": "155761",
+     "title": "Trading Sensing for Structure: Sparse IMU-EMG Fingertip Force Estimation via Neuro-inspired Structured Modeling"
+    }
+   ]
+  },
+  "transport": {
+   "core": [
+    {
+     "id": "148335",
+     "title": "Discovering Programmatic Policies from Reinforcement Learning-Based Traffic Signal Controllers",
+     "sub": "other"
+    },
+    {
+     "id": "153717",
+     "title": "ExoC2T: An exogenous-driven spatio-temporal learning framework for cross-city transfer",
+     "sub": "other"
+    },
+    {
+     "id": "153739",
+     "title": "$SE(2)$-Aware Conditional Distribution Transport for Vehicle Trajectory Generation",
+     "sub": "ad"
+    },
+    {
+     "id": "149539",
+     "title": "DriveDreamer-Policy: A Geometry-Grounded World-Action Model for Unified Generation and Planning",
+     "sub": "ad"
+    },
+    {
+     "id": "154199",
+     "title": "Learning Continuously Evolving Spatio-Temporal Explanations for Traffic Flow Forecasting",
+     "sub": "other"
+    },
+    {
+     "id": "152098",
+     "title": "AlignDrive: Aligned Lateral-Longitudinal Planning for End-to-End Autonomous Driving",
+     "sub": "ad"
+    },
+    {
+     "id": "153554",
+     "title": "XTraj: A Coarse-to-Fine Autoregressive Framework for Transferable Trajectory Generation",
+     "sub": "other"
+    },
+    {
+     "id": "154766",
+     "title": "EARefiner: An Endpoint-Aligned Diffusion Trajectory Refiner via Schrödinger Bridges for Multi-Agent Trajectory Prediction",
+     "sub": "ad"
+    },
+    {
+     "id": "154937",
+     "title": "ROAD: Rule-Grounded Context-Aware Open-Vocabulary Driver Anomaly Detection",
+     "sub": "ad"
+    },
+    {
+     "id": "139708",
+     "title": "SeoulMMOD: A Large-Scale Multimodal Origin-Destination Flow Benchmark",
+     "sub": "other"
+    },
+    {
+     "id": "139772",
+     "title": "OmniTraffic: A Controllable Generation Pipeline and Benchmark for Spatio-Temporal Traffic Reasoning",
+     "sub": "other"
+    },
+    {
+     "id": "148253",
+     "title": "From Representational Complementarity to Dual Systems: Synergizing VLM and Vision-Only Backbones for End-to-End Driving",
+     "sub": "ad"
+    },
+    {
+     "id": "139662",
+     "title": "DriveStreamBench: Evaluating User-Conditioned Watch-and-Notify in Streaming Driving Video",
+     "sub": "ad"
+    },
+    {
+     "id": "155650",
+     "title": "TwinFlux: One-Step Discrete-Continuous Flow for End-to-End Autonomous Driving",
+     "sub": "ad"
+    },
+    {
+     "id": "155620",
+     "title": "Generative Scenario Rollouts for End-to-End Autonomous Driving",
+     "sub": "ad"
+    },
+    {
+     "id": "156060",
+     "title": "MAPLE: Latent Multi-Agent Play for End-to-End Autonomous Driving",
+     "sub": "ad"
+    },
+    {
+     "id": "156081",
+     "title": "Locating and Repairing Domain Shift in VLM Trajectory Planning",
+     "sub": "ad"
+    },
+    {
+     "id": "155996",
+     "title": "Towards Effective and Transferable Physical Camouflage against Multi-View BEV-based 3D Perception in Autonomous Driving",
+     "sub": "ad"
+    },
+    {
+     "id": "139711",
+     "title": "DriveSpatial: A Benchmark for Spatiotemporal Intelligence in VLMs for Autonomous Driving",
+     "sub": "ad"
+    },
+    {
+     "id": "139732",
+     "title": "Beyond Accuracy: Auditing Agent-Removal Sensitivity in Motion Forecasting",
+     "sub": "ad"
+    },
+    {
+     "id": "139417",
+     "title": "MoT3DVG: A Benchmark for Outdoor 3D Visual Grounding with Motion-Aware Descriptions and Temporal Cues",
+     "sub": "ad"
+    },
+    {
+     "id": "139581",
+     "title": "Metropolis-Scale Road Network Datasets for Fine-Grained Urban Traffic Modeling",
+     "sub": "other"
+    },
+    {
+     "id": "149504",
+     "title": "TopoCurve: Geometry-Aware Topology Reasoning via Bézier Curves in Autonomous Driving",
+     "sub": "ad"
+    },
+    {
+     "id": "139487",
+     "title": "Learning to Synergize Textual and Visual Prompts for Fine-Grained Traffic Element Detection",
+     "sub": "ad"
+    },
+    {
+     "id": "150338",
+     "title": "DriveWAM: Video Generative Priors Enable Scalable World-Action Modeling for Autonomous Driving",
+     "sub": "ad"
+    },
+    {
+     "id": "152503",
+     "title": "UNIVERSE: Unified Video Action Models for Autonomous Driving with Flexible Mask-Modulated Modality Generation",
+     "sub": "ad"
+    },
+    {
+     "id": "151873",
+     "title": "RETR: A Structure-Preserving RGB-Event Transformer for Robust 3D Lane Detection",
+     "sub": "ad"
+    },
+    {
+     "id": "149544",
+     "title": "One Adapter For All: Towards Generalizable Many-To-One Domain Adaptation In Heterogeneous Collaborative Perception",
+     "sub": "ad"
+    },
+    {
+     "id": "152356",
+     "title": "ReflectDrive-2: Reinforcement-Learning-Aligned Self-Editing for Discrete Diffusion Driving",
+     "sub": "ad"
+    },
+    {
+     "id": "155441",
+     "title": "More Than Meets the Eye? Uncovering the Reasoning-Planning Disconnect in Training Vision-Language Driving Models",
+     "sub": "ad"
+    },
+    {
+     "id": "139842",
+     "title": "Traffic STGNNs across Sensor, City, and Time Shifts: Routing Concentration Tracks Sensitivity to Sensor Dropout",
+     "sub": "other"
+    },
+    {
+     "id": "156015",
+     "title": "CoWorld-VLA: Thinking in a Multi-Expert World Model for Autonomous Driving",
+     "sub": "ad"
+    },
+    {
+     "id": "149779",
+     "title": "Closed Loop Dynamic Driving Data Mixture for Real-Synthetic Co-Training",
+     "sub": "ad"
+    },
+    {
+     "id": "148675",
+     "title": "RAPDrive: Shared-Latent Hybrid Decoding for Reasoning and Planning in Autonomous Driving",
+     "sub": "ad"
+    },
+    {
+     "id": "148350",
+     "title": "PointForward: Feedforward Driving Reconstruction through Point-Aligned Representations",
+     "sub": "ad"
+    },
+    {
+     "id": "149058",
+     "title": "Think Densely, Act Sparsely: Latent Expert Cognitive Chains for Vision-Language-Action Autonomous Driving",
+     "sub": "ad"
+    },
+    {
+     "id": "148177",
+     "title": "LaST-VLA: Thinking in Latent Spatio-Temporal Space for Vision-Language-Action in Autonomous Driving",
+     "sub": "ad"
+    },
+    {
+     "id": "153081",
+     "title": "BiLi: Bridging the Last Mile in LiDAR Localization",
+     "sub": "ad"
+    },
+    {
+     "id": "152280",
+     "title": "SelfCritic-VLA: Language as Intrinsic Critic for Vision Language Action Models in Autonomous Driving",
+     "sub": "ad"
+    },
+    {
+     "id": "151879",
+     "title": "Bridging Structure and Language: Graph-Based Visual Reasoning for Autonomous Road Understanding",
+     "sub": "ad"
+    },
+    {
+     "id": "150050",
+     "title": "Towards Self-Supervised, Generalizable and Decomposable 4D Driving Scene Reconstruction",
+     "sub": "ad"
+    },
+    {
+     "id": "150208",
+     "title": "CRAFT: Counterfactual-to-Interactive Reinforcement Fine-Tuning for Driving Policies",
+     "sub": "ad"
+    },
+    {
+     "id": "150281",
+     "title": "RESBev: Making BEV Perception More Robust",
+     "sub": "ad"
+    },
+    {
+     "id": "149160",
+     "title": "Less Language, More Latents: Annotation-Efficient VLAs for Driving",
+     "sub": "ad"
+    },
+    {
+     "id": "150645",
+     "title": "SIMBAD: Spatio-Temporal Traffic Forecasting Robust to Aperiodicity",
+     "sub": "other"
+    },
+    {
+     "id": "153263",
+     "title": "What Probing Reveals about Autonomous Driving: Linking Internal Prediction Errors to Ego Planning",
+     "sub": "ad"
+    },
+    {
+     "id": "151391",
+     "title": "FlashPlanner: Real-Time Goal-Conditioned Flow-Matching Planning for Autonomous Driving with Online RL Fine-Tuning",
+     "sub": "ad"
+    },
+    {
+     "id": "151833",
+     "title": "Bridging Scene Generation and Planning: Driving with World Model via Unifying Vision and Motion Representation",
+     "sub": "ad"
+    },
+    {
+     "id": "151227",
+     "title": "Intend, Reflect, Refine: An Adaptive Multimodal Reflection Framework for Autonomous Driving",
+     "sub": "ad"
+    },
+    {
+     "id": "155833",
+     "title": "Explicit Geometric Chain-of-Thought for Vision-Language-Action in Autonomous Driving",
+     "sub": "ad"
+    },
+    {
+     "id": "149995",
+     "title": "UniDBO: A Unified Dual-Branch One-Step Denoising Framework for Autonomous Driving Scenario Generation",
+     "sub": "ad"
+    },
+    {
+     "id": "150030",
+     "title": "Trajectory Evaluation via Rollout-Free World Model for End-to-end Autonomous Driving",
+     "sub": "ad"
+    },
+    {
+     "id": "150102",
+     "title": "Learning Agent-Centric Vision-Language-Action World Models for Autonomous Driving",
+     "sub": "ad"
+    },
+    {
+     "id": "150220",
+     "title": "FRUC: Feedforward Dynamic Scene Reconstruction from Uncalibrated Collaborative Driving Views",
+     "sub": "ad"
+    },
+    {
+     "id": "139289",
+     "title": "The Road Ahead in Autonomous Driving: The KITScenes Multimodal Dataset",
+     "sub": "ad"
+    },
+    {
+     "id": "150589",
+     "title": "STEER: Route-Aware Adaptive Reasoning for  Autonomous Driving",
+     "sub": "ad"
+    },
+    {
+     "id": "148780",
+     "title": "FlowR2A: Learning Reward-to-Action Distribution for Multimodal Driving Planning",
+     "sub": "ad"
+    },
+    {
+     "id": "151407",
+     "title": "One Step is Enough: Multi-Agent Reinforcement Learning Based on One-Step Policy Optimization for Order Dispatch on Ride-Sharing Platforms",
+     "sub": "other"
+    },
+    {
+     "id": "150934",
+     "title": "MCSplat: Multi-View Photometric and Geometric Consistent Feed-Forward Gaussian Splatting for Driving Scenes",
+     "sub": "ad"
+    },
+    {
+     "id": "151867",
+     "title": "OmniSpace: Efficient Geometry Awareness for Autonomous Vehicles MLLMs",
+     "sub": "ad"
+    },
+    {
+     "id": "152198",
+     "title": "Beyond Raw Observations: Distilling and Storing Invariant Driving Memories for Generalizable Autonomous Driving",
+     "sub": "ad"
+    },
+    {
+     "id": "154559",
+     "title": "Coarse-to-Refine: Trajectory Self-Refinement in Single Autoregressive Pass for Driving VLA",
+     "sub": "ad"
+    },
+    {
+     "id": "148659",
+     "title": "Teaching VLMs What to Say, Not How to Reason: Rethinking Counterfactual Reasoning in Autonomous Driving",
+     "sub": "ad"
+    },
+    {
+     "id": "150348",
+     "title": "OneVL: One-Step Latent Reasoning and Planning with Vision-Language Explanation",
+     "sub": "ad"
+    },
+    {
+     "id": "152429",
+     "title": "Motion Forcing: Decoupling Ego and Object Motion via Sparse Inputs for Structured Video Generation",
+     "sub": "ad"
+    },
+    {
+     "id": "152499",
+     "title": "Grounding Driving VLA via Inverse Kinematics",
+     "sub": "ad"
+    },
+    {
+     "id": "154082",
+     "title": "DSSNet: Deep Spectral Structure Profiling Network for Traffic Flow Prediction",
+     "sub": "other"
+    },
+    {
+     "id": "139295",
+     "title": "Beyond Self-Play and Scale: A Behavior Benchmark for Generalization in Autonomous Driving",
+     "sub": "ad"
+    },
+    {
+     "id": "152870",
+     "title": "Scene-Adaptive VLA: Efficient Autonomous Driving via Dynamic Layer Routing",
+     "sub": "ad"
+    },
+    {
+     "id": "153047",
+     "title": "Driver Attention as Competitive Allocation: A Scene--Task-Aware Dual-Branch Framework",
+     "sub": "ad"
+    },
+    {
+     "id": "153115",
+     "title": "Distill to Think, Foresee to Act: Cognitive-Physical Reinforcement Learning for Autonomous Driving",
+     "sub": "ad"
+    },
+    {
+     "id": "153125",
+     "title": "AutoVLA-D: Learning a Trajectory-Geometric Condition from Reasoning for VLA Planning",
+     "sub": "ad"
+    },
+    {
+     "id": "148793",
+     "title": "Robust Offline RL for Autonomous Driving: Mitigating Heavy Tails under OOD Dynamics",
+     "sub": "ad"
+    },
+    {
+     "id": "149040",
+     "title": "DriveFuture: Future-Aware Latent World Models for Autonomous Driving",
+     "sub": "ad"
+    },
+    {
+     "id": "139161",
+     "title": "CausalDriveBench: Evaluating Causal Reasoning in Vision-Language-Action Models for Autonomous Driving",
+     "sub": "ad"
+    },
+    {
+     "id": "156095",
+     "title": "Fast-Slow Evolutionary Occupancy Prediction via Controlled Dynamics",
+     "sub": "ad"
+    },
+    {
+     "id": "149417",
+     "title": "RSSA: Robust Semantic and Spatial Aligner for Collaborative Perception",
+     "sub": "ad"
+    },
+    {
+     "id": "149564",
+     "title": "ReSMap: Recasting Satellite Priors for Robust and Accurate Online HD Map Construction",
+     "sub": "ad"
+    },
+    {
+     "id": "152372",
+     "title": "ReVMap: Vectorized Global Mapping via Connectivity-Aware Local Map Fusion",
+     "sub": "ad"
+    },
+    {
+     "id": "149929",
+     "title": "ChainFlow-VLA: Causal Flow Planning with Vision-Language Models",
+     "sub": "ad"
+    },
+    {
+     "id": "148873",
+     "title": "LR-V2X: Loss Resilient Collaborative Perception under Low-Bandwidth Communication",
+     "sub": "ad"
+    },
+    {
+     "id": "152382",
+     "title": "Aligned Delta-Triplane Transformers as Occupancy World Models",
+     "sub": "ad"
+    },
+    {
+     "id": "139623",
+     "title": "TransitLM: A Large-Scale Dataset and Benchmark for Map-Free Transit Route Generation",
+     "sub": "other"
+    },
+    {
+     "id": "138871",
+     "title": "SurvCancel: A Longitudinal Dataset and Benchmark for Dynamic Order Cancellation Prediction in On-Demand Ride-Sharing Systems",
+     "sub": "other"
+    }
+   ],
+   "borderline": [
+    {
+     "id": "152174",
+     "title": "Revisiting Autoregressive GCNs for Vehicle Routing Problems"
+    },
+    {
+     "id": "139849",
+     "title": "Automotive-ENV: Benchmarking Multimodal Models in Automotive Cockpit Environments"
+    },
+    {
+     "id": "148394",
+     "title": "SAG-Sep: Sparse Augmented Graphs and Onion-Guided Search for Rounded Capacity Cut Separation"
+    },
+    {
+     "id": "154337",
+     "title": "Neural Reconstruction of LiDAR Point Clouds under Jamming Attacks via Full-Waveform Representation and Simultaneous Laser Sensing"
+    },
+    {
+     "id": "153943",
+     "title": "SRA: Spatial Reasoning Adapter via Evolving Social Interaction Graphs for Trajectory Prediction"
+    },
+    {
+     "id": "148664",
+     "title": "LINC: Decoupling Local Consequence Scoring from Hidden Matching in Constructive Neural Routing"
+    },
+    {
+     "id": "149229",
+     "title": "LiteNav: Lightweight Map-free Outdoor Visual Navigation"
+    },
+    {
+     "id": "149933",
+     "title": "Learning Joint Semantic-Geometric Uncertainty for Structured Prediction with Closed-Loop Calibration"
+    },
+    {
+     "id": "150312",
+     "title": "ViLo: LiDAR Localization with Vision-Language Priors"
+    },
+    {
+     "id": "152000",
+     "title": "SFPR: Structural Fingerprinting for LiDAR-to-OpenStreetMap Place Recognition"
+    },
+    {
+     "id": "151153",
+     "title": "SOAR: Regression-based LiDAR Relocalization for UAVs"
+    },
+    {
+     "id": "151339",
+     "title": "All Roads Lead to Rome: Flow-driven Multi-Anchor Exploration for Open-Environment Active 3D Mapping"
+    },
+    {
+     "id": "151724",
+     "title": "Trustworthy and Efficient Map-Free LiDAR Localization via Scan-Pose Alignment and Flow Matching"
+    },
+    {
+     "id": "155420",
+     "title": "DEG: Diffusion-Enhanced GFlowNet for Solving Vehicle Routing Problems"
+    },
+    {
+     "id": "152490",
+     "title": "LINK: Learning to Localize from Known to Unknown Scenes"
+    },
+    {
+     "id": "152772",
+     "title": "Learning to Deaggregate: Large-scale Trajectory Generation with Spatial Priors"
+    },
+    {
+     "id": "149456",
+     "title": "Seeing Beyond the Next Step: World-Model-Guided Human-Like Navigation in Multi-Agent Scenes"
+    },
+    {
+     "id": "139539",
+     "title": "STRIDE: Automated Evaluation of Text-to-Trajectory Alignment across Diverse Contexts"
+    },
+    {
+     "id": "154638",
+     "title": "City-RAG: Stepping Into a City via Spatially-Grounded Video Generation"
+    },
+    {
+     "id": "152734",
+     "title": "AdaOcc: Adaptive 3D Occupancy Prediction for Embodied Tasks"
+    },
+    {
+     "id": "138983",
+     "title": "NavAble: A Large-Scale Dataset and Synthetic Data Generation Pipeline for Blind Navigation"
+    },
+    {
+     "id": "154649",
+     "title": "STEMFly: Enhancing UAV Vision-Language Navigation via Sensor Grounding, Temporal Diversity and Episodic Memory"
+    },
+    {
+     "id": "149783",
+     "title": "ProtoVis-Nav: Prototypical Visual Imagination for Visual-Spatial Aligned UAV Navigation"
+    },
+    {
+     "id": "139165",
+     "title": "SatNav: A Scalable Benchmark for Long-Horizon UAV Vision-Language Navigation from Satellite Imagery"
+    },
+    {
+     "id": "155167",
+     "title": "SPACE: Unifying Symmetric and Asymmetric Routing Problems for Generalist Neural Solver"
+    },
+    {
+     "id": "149642",
+     "title": "Efficient Decoder Scaling Strategy for Constructive Neural Routing Solvers"
+    },
+    {
+     "id": "149840",
+     "title": "FreeOcc: Decoupling Ego-Motion for Efficient 4D Occupancy Forecasting via Continuous Flow Matching"
+    },
+    {
+     "id": "150057",
+     "title": "MoCAR: Motion-code Coordinate-aware AutoRegression for Continuous Trajectory Forecasting"
+    },
+    {
+     "id": "151240",
+     "title": "G-PAC: Constructing Cohesive Pseudo-Features for Generalizable Physical Adversarial Camouflage"
+    }
+   ]
+  },
+  "environment": {
+   "core": [
+    {
+     "id": "153606",
+     "title": "AeroChem: Closed-loop Physics-Informed State Space Modeling for Long-term Chemically-Reactive Air Quality Forecasting"
+    },
+    {
+     "id": "153693",
+     "title": "Tyche: One Step Flow for Efficient Probabilistic Weather Forecasting"
+    },
+    {
+     "id": "154246",
+     "title": "ExtrapAir: Air Quality Inference at Unmonitored Locations via Weather-Bridged Spatial Attention"
+    },
+    {
+     "id": "155892",
+     "title": "PROLA: Principal-Orthogonal Low-rank Adaptation for Predictive Spatiotemporal Weather Downscaling"
+    },
+    {
+     "id": "139795",
+     "title": "PhysMetrics.Weather: An Evaluation Framework for Physical Consistency in ML Weather Models"
+    },
+    {
+     "id": "139341",
+     "title": "FireMPC: A Multi-Source Pan-Canadian Wildfire Benchmark Revealing Spatiotemporal Generalization Gaps"
+    },
+    {
+     "id": "139041",
+     "title": "OroPrecipBench: a km-scale benchmark for spatial precipitation downscaling over complex terrain"
+    },
+    {
+     "id": "139706",
+     "title": "AQBENCH: Benchmarking Neural Surrogates for Air Quality Forecasting"
+    },
+    {
+     "id": "148682",
+     "title": "$PAS^2$: Physics-Anchored Spectral Reasoning for Air Quality Forecasting"
+    },
+    {
+     "id": "152070",
+     "title": "GCD: GCM-consistent Diffusion for Zero-shot Downscaling across Heterogeneous GCMs"
+    },
+    {
+     "id": "152322",
+     "title": "Generating the Wild: Individual-Consistent Image-to-Video Generation for Wildlife"
+    },
+    {
+     "id": "154614",
+     "title": "AirMPA: A Meteorology-to-Pollution Adapter for Global Air Quality Forecasting"
+    },
+    {
+     "id": "155879",
+     "title": "Scaling Storm-Resolving Atmospheric AI Simulation to the Entire Planet"
+    },
+    {
+     "id": "150573",
+     "title": "OceanCBM: A Concept Bottleneck Model for Mechanistic Interpretability in Ocean Forecasting"
+    },
+    {
+     "id": "154525",
+     "title": "AeroMosaic: Transport-Aware Spatiotemporal Multimodal Learning for Atmospheric Pollution Risk"
+    },
+    {
+     "id": "153842",
+     "title": "GraphMet: Learning Spectral Compositional Koopman Operators for Global-to-Regional Weather Forecasting"
+    },
+    {
+     "id": "150010",
+     "title": "REACT: Physically and Chemically Consistent Reconstruction of Marine Active Tracers"
+    },
+    {
+     "id": "139191",
+     "title": "The BAMBI Dataset: Multimodal Nadir UAV-Recordings of Forest Wildlife"
+    },
+    {
+     "id": "150222",
+     "title": "Blind-Window Forecasting: Real-Time Benchmarking and Multimodal Reconstruction for Tropical Cyclones"
+    },
+    {
+     "id": "151699",
+     "title": "Njord: A Probabilistic Graph Neural Network for Ensemble Ocean Forecasting"
+    },
+    {
+     "id": "152217",
+     "title": "AtmoZero: Self-Play Post-Training for Caption-Free Weather Time-Series Captioning"
+    },
+    {
+     "id": "152997",
+     "title": "DC-Ocean: Deep Latent Compression for Global High-Resolution Ocean Forecasting"
+    },
+    {
+     "id": "149073",
+     "title": "BlendCast: Teaching Vision-Language Model to Anticipate Member Skill in Weather Ensembles"
+    },
+    {
+     "id": "148663",
+     "title": "Otter Weather: Skillful and computationally-efficient medium-range weather forecasting"
+    },
+    {
+     "id": "152938",
+     "title": "GeoRad-3D: Factorized Geometry Transport and Residual Radiometry for 3D Radar Nowcasting"
+    },
+    {
+     "id": "139449",
+     "title": "PhysTC: A Physics-Enhanced Dataset and Architecture for High-Precision Tropical Cyclone Forecasting"
+    }
+   ],
+   "borderline": [
+    {
+     "id": "139454",
+     "title": "RSRCC: A Remote Sensing Regional Change Comprehension Benchmark Constructed via Retrieval-Augmented Best-of-𝑁 Ranking"
+    },
+    {
+     "id": "140115",
+     "title": "Sustainability in the Loop: AI Model Development Should Be Multi-Objective"
+    },
+    {
+     "id": "156113",
+     "title": "How Much of a Model Do We Need? Redundancy and Slimmability in Remote Sensing Foundation Models"
+    },
+    {
+     "id": "139821",
+     "title": "VLRS-Bench: A Vision-Language Reasoning Benchmark for Remote Sensing"
+    },
+    {
+     "id": "154009",
+     "title": "DIAGNO: Diagonal Spherical Neural Operators for Heterogeneous Earth Dynamics Modeling"
+    },
+    {
+     "id": "139775",
+     "title": "Can LLM Agents Respond to Disasters? Benchmarking Heterogeneous Geospatial Reasoning in Emergency Operations"
+    },
+    {
+     "id": "138959",
+     "title": "INVITA-WheatFieldState: A Real-World Benchmark for Crop-State Estimation in Wheat Field Trials"
+    },
+    {
+     "id": "139610",
+     "title": "SenseBench: A Benchmark for Remote Sensing Low-Level Visual Perception and Description in Large Vision-Language Models"
+    },
+    {
+     "id": "139010",
+     "title": "AgriManager: A Framework and Benchmark for LLM-RL Generalization in Agricultural Management"
+    },
+    {
+     "id": "139820",
+     "title": "GeoG2U-Bench: When Does Generation Help Understanding in Ultra-High-Resolution Remote Sensing?"
+    },
+    {
+     "id": "150526",
+     "title": "Predicting the Needle in a Petabyte Scale Haystack: Open-Vocabulary Event Anticipation in Satellite Imagery"
+    },
+    {
+     "id": "150169",
+     "title": "Decomposing Earth Embeddings with Sparse Autoencoders"
+    },
+    {
+     "id": "150827",
+     "title": "EviSAM3: Evidence-Driven SAM3 for Referring Remote Sensing Image Segmentation"
+    },
+    {
+     "id": "139411",
+     "title": "AgroOmni: A Large-Scale Multi-view Agricultural Dataset for Cross-Scale Multimodal Reasoning"
+    },
+    {
+     "id": "148788",
+     "title": "Query as a Resource: Activity-Cost Guided Remote Sensing Domain-Incremental Object Detection"
+    },
+    {
+     "id": "139617",
+     "title": "PolyTopoBench: A Benchmark for Complex Vector Polygon Generation from Remote Sensing Imagery"
+    },
+    {
+     "id": "153039",
+     "title": "EO-WM: Toward Physically Informed World Modeling for Probabilistic Earth Observation Forecasting"
+    },
+    {
+     "id": "150652",
+     "title": "GeoCore-9B: Towards Geo-Aware Generative Foundation Models in Earth Observation"
+    },
+    {
+     "id": "152062",
+     "title": "GeoReason: Bridging Logical Reasoning and Spatial Fidelity in Remote Sensing Segmentation"
+    },
+    {
+     "id": "139205",
+     "title": "Nereus: A Large-Scale Underwater Dataset for Fine-Grained Attribute Understanding and Grounded Counting Perception"
+    },
+    {
+     "id": "153724",
+     "title": "SPEXT: A Decoupled Multi-Spectral Foundation Model for Earth Observation and Vision-Language Grounding"
+    },
+    {
+     "id": "153297",
+     "title": "LEVDA: Latent Ensemble Variational Data Assimilation via Differentiable Dynamics"
+    },
+    {
+     "id": "139492",
+     "title": "GEMS-3D: A Large-Scale 3D Gravity, Electrical, Magnetic, and Seismic Earth Simulation Dataset for Multimodal Geophysical Learning"
+    },
+    {
+     "id": "148379",
+     "title": "PIU-CR: Physics-Informed Deep Unfolding Network with SAR-Optical Image Fusion for Cloud Removal"
+    },
+    {
+     "id": "152726",
+     "title": "TrackFish3D: Self-Supervised 3D Tracking of Schooling Fish from Multi-view Videos"
+    },
+    {
+     "id": "139783",
+     "title": "InSpect: A Curated Natural History Collection Dataset for Insect Specimen Understanding"
+    },
+    {
+     "id": "151961",
+     "title": "Nature3D-AD: Geometry-Aware Feature Learning for Natural-Growth 3D Anomaly Detection"
+    },
+    {
+     "id": "154280",
+     "title": "SpRePE: A Spherical Geometry-Aware Position Embedding scheme for Vision Transformers"
+    }
+   ]
+  },
+  "power": {
+   "core": [
+    {
+     "id": "155974",
+     "title": "DGRAF: Observation-Quality-Aware Reinforcement Learning for Dynamic Reconfigurable Batteries"
+    },
+    {
+     "id": "154743",
+     "title": "NeuralBES: A Differentiable, Control-Aware Emulator for Scalable Building Energy Modeling"
+    },
+    {
+     "id": "155823",
+     "title": "ADA: Resolving Attribution Ambiguity in End-to-End Power System Dispatch via Two-Time-Scale Stochastic Approximation"
+    },
+    {
+     "id": "153171",
+     "title": "Reconciling Operational Energy Trilemma: A Heterogeneous Risk-Constrained MDP Framework with Residual Policy Learning"
+    },
+    {
+     "id": "139076",
+     "title": "DC2Grid: Multi-Objective Hierarchical RL Benchmark for Grid-Interactive Data Centers that Relieve Power System Stress"
+    }
+   ],
+   "borderline": [
+    {
+     "id": "153316",
+     "title": "Inverse Modeling for Laser Pulse Shape Design in Inertial Confinement Fusion"
+    },
+    {
+     "id": "139831",
+     "title": "Offline Reinforcement Learning for Plasma Control in Nuclear Fusion: Codebase and Benchmark"
+    },
+    {
+     "id": "151795",
+     "title": "Energy Is All We Need: Beyond FLOPs in Model-Heterogeneous Federated Learning"
+    },
+    {
+     "id": "151856",
+     "title": "Dynamics-Informed Adaptive Offline RL for Real-Time Tokamak Plasma Control"
+    },
+    {
+     "id": "139216",
+     "title": "CoilStellaration: A Dataset and Benchmark for Engineering-Aware Stellarator Coilset Generation"
+    },
+    {
+     "id": "149152",
+     "title": "AT-SKM-Net: An Accelerated Trainable Sampling Kaczmarz-Motzkin Framework for Linear Hard-Constraint Feasibility on Dynamic Graphs"
+    },
+    {
+     "id": "152921",
+     "title": "Decomposing Temporal and Job-Induced Dynamics for Probabilistic Computing Workload Forecasting via Graph-Conditioned Dual-Branch Diffusion"
+    },
+    {
+     "id": "139316",
+     "title": "VEHBench: A Stage-Local Diagnostic Benchmark for LLM-Assisted Vibration Energy Harvester Design"
+    },
+    {
+     "id": "150915",
+     "title": "The $1/\\mathcal{W}$ Law: Context Length is the Dominant Energy Lever in LLM Inference Fleets"
+    }
+   ]
+  }
+ }
+}
