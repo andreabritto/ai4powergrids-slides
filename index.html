@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>AI4PowerGrids @ NeurIPS 2026 – Closing remarks (private)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/deck.css" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+</head>
+<body>
+<!--
+  This is the CLOSING REMARKS part only, split out from the main deck
+  (https://github.com/andreabritto/ai4powergrids-slides) so it can stay private:
+  the Best Paper Award slide must not be visible before the live reveal.
+
+  HOW TO EDIT
+  - Fill in the Best Paper Award slide's two TODO lines before presenting.
+  - Each <section class="slide"> is one 1920x1080 slide. Add class="fragment" to
+    reveal an element on the next key press.
+  - Press -> / Space to advance, <- to go back, F for fullscreen.
+-->
+<main class="deck">
+  <div class="part" data-part="closing">
+
+  <!-- Closing title -->
+  <section class="slide slide--hero" id="closing" data-focus-x="85" data-focus-y="35">
+    <div class="hero-bg"></div>
+    <div class="hero-shade"></div>
+    <div class="hero-badge"><img src="assets/favicon.svg" alt="" />AI4PowerGrids</div>
+    <div class="hero-content">
+      <div class="pill">Closing Remarks</div>
+      <h1>Thank you for a<br />great day</h1>
+      <p class="subtitle">AI Foundations for Power Grids · NeurIPS 2026</p>
+      <div class="hero-presenter">
+        <img src="assets/people/rabab.jpg" alt="" />
+        <span>Presented by Rabab Haider</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- What did we learn? -->
+  <section class="slide">
+    <div class="slide__brand"><span><img src="assets/favicon.svg" alt="" /><strong>AI4PowerGrids</strong> · NeurIPS 2026</span><span>Closing remarks</span></div>
+    <h2>What did we learn today?</h2>
+    <ol class="questions questions--answers">
+      <li class="fragment"><span class="muted">Gaps between ML research and real-world grid needs</span><br />Good on average isn't safe in the control room: several papers meet nearly every constraint yet still take an infeasible or unsafe action.</li>
+      <li class="fragment"><span class="muted">Missing benchmarks, datasets and evaluation practices</span><br />18 of our 31 papers train on simulated data only, and results don't always travel: rankings flip on new grids, and speed-ups depend on the baseline.</li>
+      <li class="fragment"><span class="muted">How the ML and power systems communities can collaborate</span><br />The results that hold up pair ML with grid engineering: physics, solvers, repair steps, AC checks. Operators hold what ML can't simulate (real data, failure criteria, verifiers).</li>
+    </ol>
+    <div class="slide__num"></div>
+  </section>
+
+  <!-- Best paper: TODO fill in before presenting, keep this file private until then -->
+  <section class="slide">
+    <div class="slide__brand"><span><img src="assets/favicon.svg" alt="" /><strong>AI4PowerGrids</strong> · NeurIPS 2026</span><span>Award</span></div>
+    <h2>Best Paper Award</h2>
+    <p class="lead">And the award goes to…</p>
+    <div class="award fragment">
+      <p class="eyebrow warm">Best Paper · AI4PowerGrids 2026</p>
+      <p class="award__title">TODO: Paper title</p>
+      <p class="award__authors">TODO: Authors</p>
+    </div>
+    <div class="slide__num"></div>
+  </section>
+
+  <!-- Acknowledgments -->
+  <section class="slide">
+    <div class="slide__brand"><span><img src="assets/favicon.svg" alt="" /><strong>AI4PowerGrids</strong> · NeurIPS 2026</span><span>Closing remarks</span></div>
+    <h2>Thank you</h2>
+    <div class="thanks">
+      <div class="card"><h3>Authors &amp; attendees</h3><p>98 submissions. Thank you for being part of this workshop.</p></div>
+      <div class="card"><h3>Program committee &amp; reviewers</h3><p>39 reviewers and 198 careful reviews</p></div>
+      <div class="card"><h3>Invited speakers &amp; panelists</h3><p>8 invited talks and a panel discussion</p></div>
+      <div class="card"><h3>Sponsors &amp; supporters</h3><p><strong>Microsoft Research</strong>, for sponsoring today's network lunch</p></div>
+    </div>
+    <div class="slide__num"></div>
+  </section>
+
+  <!-- Thank you / stay in touch -->
+  <section class="slide slide--hero" data-focus-x="50" data-focus-y="40" data-intensity="1.2">
+    <div class="hero-bg"></div>
+    <div class="hero-shade"></div>
+    <div class="hero-badge"><img src="assets/favicon.svg" alt="" />AI4PowerGrids</div>
+    <div class="hero-content">
+      <h1>Thank you!</h1>
+      <p class="subtitle">Let's keep building AI the grid can trust.</p>
+      <div class="hero-meta">
+        <span>ai4powergrids.github.io</span>
+        <span>ai4powergrids@gmail.com</span>
+      </div>
+    </div>
+    <figure class="qr qr--hero"><img src="assets/qr/website.svg" alt="QR code: ai4powergrids.github.io" /><figcaption>ai4powergrids.github.io</figcaption></figure>
+  </section>
+  </div>
+</main>
+
+<div class="progress"></div>
+<div class="help">← → navigate · F fullscreen · B blank · H hide · Ctrl+P export PDF</div>
+
+<script src="assets/grid-data.js"></script>
+<script src="assets/grid-animation.js"></script>
+<script src="assets/deck.js"></script>
+</body>
+</html>
